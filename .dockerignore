@@ -1,0 +1,14 @@
+.git
+.venv
+.env
+.env.*
+__pycache__
+.pytest_cache
+.ruff_cache
+data/raw/*.pdf
+data/raw/*.PDF
+data/ocr_cache
+infra/.terraform
+eval/results
+tests
+docs

@@ -13,7 +13,7 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from app.config import Settings, get_settings
-from app.db import check_db_health, purge_old_query_logs
+from app.db import check_db_health, get_query_stats, purge_old_query_logs
 from app.rag import answer_question
 from app.security import verify_access
 
@@ -88,6 +88,24 @@ def health(settings: Annotated[Settings, Depends(get_settings)]) -> dict:
         "status": "ok",
         "provider": settings.provider,
         "database": db,
+    }
+
+
+@app.get("/stats")
+def stats(settings: Annotated[Settings, Depends(get_settings)]) -> dict:
+    """Métriques agrégées en direct (aucune donnée personnelle exposée)."""
+    try:
+        metrics = get_query_stats(settings.database_url)
+    except Exception as exc:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=f"Statistiques indisponibles : {exc}",
+        ) from exc
+    return {
+        "provider": settings.provider,
+        "hybrid_search": settings.use_hybrid_search,
+        "similarity_threshold": settings.similarity_threshold,
+        **metrics,
     }
 
 

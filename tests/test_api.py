@@ -41,6 +41,32 @@ def test_health_endpoint(monkeypatch) -> None:
         app.dependency_overrides.clear()
 
 
+def test_stats_endpoint(monkeypatch) -> None:
+    app.dependency_overrides[get_settings] = _override_settings
+    monkeypatch.setattr(
+        "app.main.get_query_stats",
+        lambda _url: {
+            "documents": 10,
+            "chunks": 314,
+            "total_queries": 12,
+            "answers": 9,
+            "refusals": 3,
+            "refusal_rate_pct": 25.0,
+            "median_latency_ms": 1720,
+            "total_cost_usd": 0.0,
+        },
+    )
+    try:
+        client = TestClient(app)
+        resp = client.get("/stats")
+        assert resp.status_code == 200
+        body = resp.json()
+        assert body["total_queries"] == 12
+        assert body["refusal_rate_pct"] == 25.0
+    finally:
+        app.dependency_overrides.clear()
+
+
 def test_ask_requires_password_and_enforces_rate_limit(monkeypatch) -> None:
     rate_limiter.reset()
     app.dependency_overrides[get_settings] = _override_settings

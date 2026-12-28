@@ -1,0 +1,36 @@
+# Blueprint Render (Web Service Free Tier : 0 $/mois)
+# Base PostgreSQL + pgvector hébergée gratuitement sur Neon ou Supabase (DATABASE_URL)
+services:
+  - type: web
+    name: assistant-reglements-longueuil
+    runtime: docker
+    plan: free
+    region: ohio
+    healthCheckPath: /health
+    envVars:
+      - key: PROVIDER
+        value: gemini
+      - key: GEMINI_EMBEDDING_MODEL
+        value: gemini-embedding-001
+      - key: GEMINI_LLM_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_IS_FREE_TIER
+        value: "true"
+      - key: EMBEDDING_DIMENSIONS
+        value: "1024"
+      - key: TOP_K
+        value: "5"
+      - key: SIMILARITY_THRESHOLD
+        value: "0.645"
+      - key: USE_HYBRID_SEARCH
+        value: "true"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "20"
+      - key: LOG_RETENTION_DAYS
+        value: "30"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: APP_PASSWORD
+        sync: false

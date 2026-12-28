@@ -36,7 +36,7 @@
       text-align: center;
     }
     .container {
-      max-width: 860px;
+      max-width: 900px;
       margin: 24px auto;
       padding: 0 16px 48px;
     }
@@ -46,9 +46,32 @@
       letter-spacing: -0.01em;
     }
     header p {
-      margin: 0 0 18px;
+      margin: 0 0 16px;
       color: var(--muted);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .stat-label {
+      font-size: 0.76rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .stat-value {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-top: 2px;
     }
     .notice {
       background: var(--warn-bg);
@@ -108,22 +131,33 @@
     }
     button.primary:hover { background: var(--primary-hover); }
     button.primary:disabled { opacity: 0.6; cursor: wait; }
+    .themes {
+      margin-top: 14px;
+      border-top: 1px solid #edf1f6;
+      padding-top: 12px;
+    }
+    .themes-title {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
     .examples {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 12px;
+      gap: 7px;
     }
     .chip {
       background: #eef3f9;
       color: #20426e;
       border: 1px solid #d2dfef;
       border-radius: 999px;
-      padding: 5px 12px;
-      font-size: 0.82rem;
+      padding: 5px 11px;
+      font-size: 0.81rem;
       cursor: pointer;
     }
     .chip:hover { background: #dfeafa; }
+    .chip.multi { background: #eef1fb; color: #362f78; border-color: #cfc9f3; }
     .chip.trap { background: #fdf1e6; color: #8c4a08; border-color: #f2cfa8; }
     .badge {
       display: inline-block;
@@ -211,6 +245,29 @@
       </p>
     </header>
 
+    <section class="stats-grid" aria-label="Métriques en direct">
+      <div class="stat-card">
+        <div class="stat-label">Corpus indexé</div>
+        <div class="stat-value" id="stat-corpus">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Questions traitées</div>
+        <div class="stat-value" id="stat-queries">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Taux de refus</div>
+        <div class="stat-value" id="stat-refusal">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Latence médiane</div>
+        <div class="stat-value" id="stat-latency">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Coût cumulé</div>
+        <div class="stat-value" id="stat-cost">—</div>
+      </div>
+    </section>
+
     <div class="notice">
       <strong>Confidentialité :</strong> ne saisissez aucun renseignement personnel (nom, adresse,
       téléphone, numéro de lot). Les journaux techniques sont effacés automatiquement après 30 jours.
@@ -228,11 +285,20 @@
           maxlength="600"
         ></textarea>
 
-        <div class="examples" aria-label="Exemples de questions">
-          <button type="button" class="chip" data-q="Me faut-il un permis pour installer une clôture sur ma propriété résidentielle à Longueuil ?">Permis clôture ?</button>
-          <button type="button" class="chip" data-q="Quelle grandeur maximale peut avoir mon cabanon dans la cour d'une maison unifamiliale ?">Taille max cabanon</button>
-          <button type="button" class="chip" data-q="Quels documents dois-je fournir pour construire un garage isolé, et à quelle distance minimale doit-il être de ma maison et d'une remise ?">Garage isolé (multi-passages)</button>
-          <button type="button" class="chip trap" data-q="Combien coûte exactement en dollars le permis de construction pour un garage isolé en 2026 ?">Piège : tarif en $</button>
+        <div class="themes" aria-label="Exemples guidés par thème">
+          <div class="themes-title">Exemples rapides par thème (cliquez pour remplir) :</div>
+          <div class="examples">
+            <button type="button" class="chip" data-q="Me faut-il un permis pour installer une clôture sur ma propriété résidentielle à Longueuil ?">Clôture : permis ?</button>
+            <button type="button" class="chip" data-q="Quelle grandeur maximale peut avoir mon cabanon dans la cour d'une maison unifamiliale ?">Cabanon : taille max</button>
+            <button type="button" class="chip" data-q="Est-ce qu'une haie de cèdres autour de ma piscine peut remplacer une clôture de sécurité ?">Piscine : haie de cèdres ?</button>
+            <button type="button" class="chip" data-q="Je veux construire ou refaire ma terrasse surélevée à plus de 1,5 m du sol : quels documents dois-je fournir pour le permis ?">Terrasse &gt; 1,5 m</button>
+            <button type="button" class="chip" data-q="Si je fais juste de petites réparations sans toucher à la structure ni aux fenêtres extérieures, ai-je besoin d'un permis de construction ?">Petits travaux (art. 7)</button>
+            <button type="button" class="chip" data-q="Puis-je aménager un petit appartement à louer à l'intérieur ou au-dessus de mon garage détaché ?">Logement dans garage ?</button>
+            <button type="button" class="chip multi" data-q="Quels documents dois-je fournir pour construire un garage isolé, et à quelle distance minimale doit-il être de ma maison et d'une remise ?">Multi-passages : garage</button>
+            <button type="button" class="chip multi" data-q="Qu'a modifié le règlement CO-2025-1317 au règlement CO-2024-1285, et quelle est la durée de validité d'un certificat d'autorisation pour l'aménagement d'une piscine ou d'une clôture d'enceinte ?">Multi-règlements : 2025</button>
+            <button type="button" class="chip trap" data-q="Quel jour de la semaine passe la collecte des ordures et du recyclage dans l'arrondissement de Saint-Hubert ?">Piège : collecte ordures</button>
+            <button type="button" class="chip trap" data-q="Combien coûte exactement en dollars le permis de construction pour un garage isolé à Longueuil en 2026 ?">Piège : tarif en $</button>
+          </div>
         </div>
 
         <div class="row">
@@ -289,6 +355,23 @@
 
     const savedPwd = sessionStorage.getItem("demo_app_password");
     if (savedPwd) passwordInput.value = savedPwd;
+
+    async function refreshStats() {
+      try {
+        const res = await fetch("/stats");
+        if (!res.ok) return;
+        const s = await res.json();
+        document.getElementById("stat-corpus").textContent = `${s.documents} docs · ${s.chunks}`;
+        document.getElementById("stat-queries").textContent = String(s.total_queries);
+        document.getElementById("stat-refusal").textContent = `${s.refusal_rate_pct} %`;
+        document.getElementById("stat-latency").textContent =
+          s.median_latency_ms > 0 ? `${(s.median_latency_ms / 1000).toFixed(2)} s` : "—";
+        document.getElementById("stat-cost").textContent = `$${Number(s.total_cost_usd).toFixed(4)}`;
+      } catch (_err) {
+        // Silencieux si la DB démarre
+      }
+    }
+    refreshStats();
 
     document.querySelectorAll(".chip").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -384,6 +467,7 @@
         });
 
         resultCard.classList.remove("hidden");
+        refreshStats();
       } catch (err) {
         errorBox.textContent = err.message || "Erreur réseau.";
         errorBox.classList.remove("hidden");

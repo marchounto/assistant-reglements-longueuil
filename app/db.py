@@ -62,3 +62,36 @@ def check_db_health(database_url: str | None = None) -> dict[str, int | bool]:
         "documents": int(docs["n"]) if docs else 0,
         "chunks": int(chunks["n"]) if chunks else 0,
     }
+
+
+def get_query_stats(database_url: str | None = None) -> dict[str, int | float]:
+    """Retourne des métriques agrégées (sans aucune donnée personnelle) pour le tableau de bord."""
+    with get_connection(database_url) as conn:
+        docs = conn.execute("SELECT COUNT(*) AS n FROM documents").fetchone()
+        chunks = conn.execute("SELECT COUNT(*) AS n FROM chunks").fetchone()
+        row = conn.execute(
+            """
+            SELECT
+                COUNT(*) AS total,
+                COUNT(*) FILTER (WHERE statut = 'answer') AS answers,
+                COUNT(*) FILTER (WHERE statut = 'refusal') AS refusals,
+                COALESCE(PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY duree_ms), 0) AS median_ms,
+                COALESCE(SUM(cout_usd_estime), 0) AS total_cost_usd
+            FROM query_logs
+            """
+        ).fetchone()
+
+    total = int(row["total"]) if row else 0
+    answers = int(row["answers"]) if row else 0
+    refusals = int(row["refusals"]) if row else 0
+    refusal_rate = round((refusals / total) * 100.0, 1) if total > 0 else 0.0
+    return {
+        "documents": int(docs["n"]) if docs else 0,
+        "chunks": int(chunks["n"]) if chunks else 0,
+        "total_queries": total,
+        "answers": answers,
+        "refusals": refusals,
+        "refusal_rate_pct": refusal_rate,
+        "median_latency_ms": int(round(float(row["median_ms"]))) if row else 0,
+        "total_cost_usd": round(float(row["total_cost_usd"]), 6) if row else 0.0,
+    }
