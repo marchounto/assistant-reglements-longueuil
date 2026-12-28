@@ -1,0 +1,325 @@
+[
+  {
+    "id": "Q01",
+    "type": "directe",
+    "question": "Me faut-il un permis pour installer une clôture sur ma propriété résidentielle à Longueuil ?",
+    "expected_status": "answer",
+    "expected_answer": "En règle générale, aucun permis n'est requis pour une clôture résidentielle, mais un certificat d'autorisation peut être exigé selon la nature ou la localisation (ex. enceinte de piscine, site patrimonial cité hors cour arrière, ou usage autre que résidentiel).",
+    "expected_sources": [
+      {"document": "Fiche — Clôture", "page": 1}
+    ],
+    "must_contain_any": ["non requis", "pas requis", "aucun permis", "certificat d'autorisation"]
+  },
+  {
+    "id": "Q02",
+    "type": "directe",
+    "question": "Quelle est la hauteur maximale autorisée pour une clôture en cour arrière ?",
+    "expected_status": "answer",
+    "expected_answer": "2 m du niveau du sol (ou 2,5 m d'une ligne de terrain adjacente à une bande tampon requise sur un terrain voisin d'un usage autre que résidentiel).",
+    "expected_sources": [
+      {"document": "Fiche — Clôture", "page": 1}
+    ],
+    "must_contain_any": ["2 m", "2,5 m"]
+  },
+  {
+    "id": "Q03",
+    "type": "directe",
+    "question": "Quels matériaux ou types de clôtures sont prohibés à Longueuil ?",
+    "expected_status": "answer",
+    "expected_answer": "Les panneaux de bois de type contreplaqué ou aggloméré (et similaires), le fil de fer barbelé et la clôture électrifiée.",
+    "expected_sources": [
+      {"document": "Fiche — Clôture", "page": 1}
+    ],
+    "must_contain_any": ["contreplaqué", "barbelé", "électrifiée"]
+  },
+  {
+    "id": "Q04",
+    "type": "directe",
+    "question": "Quelle est la superficie maximale autorisée pour un garage isolé sur un terrain résidentiel ?",
+    "expected_status": "answer",
+    "expected_answer": "50 m², sans excéder 10 % de la superficie du terrain (et pour un bâtiment principal de 4 logements et plus, la superficie cumulative de tous les bâtiments accessoires est fixée à 80 m²).",
+    "expected_sources": [
+      {"document": "Fiche — Garage isolé", "page": 1}
+    ],
+    "must_contain_any": ["50 m²", "50 m2", "10 %"]
+  },
+  {
+    "id": "Q05",
+    "type": "directe",
+    "question": "Quelle est la hauteur maximale de la porte donnant accès aux véhicules pour un garage isolé ?",
+    "expected_status": "answer",
+    "expected_answer": "2,75 m (pour une hauteur totale maximale du garage de 4,5 m et un mur extérieur maximal de 3,5 m).",
+    "expected_sources": [
+      {"document": "Fiche — Garage isolé", "page": 1}
+    ],
+    "must_contain_any": ["2,75"]
+  },
+  {
+    "id": "Q06",
+    "type": "directe",
+    "question": "À partir de quelle profondeur d'eau un bassin extérieur est-il considéré comme une piscine nécessitant un permis ?",
+    "expected_status": "answer",
+    "expected_answer": "60 cm ou plus de profondeur d'eau (à l'exclusion d'un bain à remous ou d'une cuve thermale d'une capacité maximale de 2 000 L).",
+    "expected_sources": [
+      {"document": "Fiche — Piscine", "page": 1}
+    ],
+    "must_contain_any": ["60 cm"]
+  },
+  {
+    "id": "Q07",
+    "type": "directe",
+    "question": "Quelle est la distance minimale à respecter entre une piscine résidentielle et une ligne de terrain ?",
+    "expected_status": "answer",
+    "expected_answer": "0,5 m d'une ligne de terrain.",
+    "expected_sources": [
+      {"document": "Fiche — Piscine", "page": 1}
+    ],
+    "must_contain_any": ["0,5 m", "0.5 m"]
+  },
+  {
+    "id": "Q08",
+    "type": "directe",
+    "question": "Quelle est la hauteur minimale exigée pour l'enceinte autour d'une piscine creusée ?",
+    "expected_status": "answer",
+    "expected_answer": "Une enceinte doit avoir une hauteur minimale de 1,2 m en tout point à partir du sol.",
+    "expected_sources": [
+      {"document": "Fiche — Piscine", "page": 8}
+    ],
+    "must_contain_any": ["1,2 m", "1.2 m"]
+  },
+  {
+    "id": "Q09",
+    "type": "directe",
+    "question": "Quelle est la durée de validité d'un permis de construction visant un bâtiment accessoire ?",
+    "expected_status": "answer",
+    "expected_answer": "12 mois à compter de sa délivrance (périmé après 6 mois si les travaux ne sont pas commencés ou suspendus pendant 6 mois continus).",
+    "expected_sources": [
+      {"document": "Règlement CO-2024-1285 sur les permis et certificats", "page": 41}
+    ],
+    "must_contain_any": ["12 mois"]
+  },
+  {
+    "id": "Q10",
+    "type": "directe",
+    "question": "Quelle est la taille maximale par fichier PDF acceptée lors d'une demande de permis en ligne à Longueuil ?",
+    "expected_status": "answer",
+    "expected_answer": "10 Mo maximum en format PDF sur permisenligne.longueuil.quebec.",
+    "expected_sources": [
+      {"document": "Fiche — Agrandissement résidentiel", "page": 1},
+      {"document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle", "page": 1},
+      {"document": "Fiche — Garage isolé", "page": 5}
+    ],
+    "must_contain_any": ["10 Mo"]
+  },
+  {
+    "id": "Q11",
+    "type": "citoyen",
+    "question": "Je veux construire ou refaire ma terrasse surélevée à plus de 1,5 m du sol : quels documents dois-je fournir pour le permis ?",
+    "expected_status": "answer",
+    "expected_answer": "Un certificat de localisation existant présentant l'implantation du balcon ou de la galerie, des plans d'architecture à l'échelle, et une procuration si vous n'êtes pas le propriétaire.",
+    "expected_sources": [
+      {"document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol", "page": 1}
+    ],
+    "must_contain_any": ["certificat de localisation", "plans d'architecture"]
+  },
+  {
+    "id": "Q12",
+    "type": "citoyen",
+    "question": "Quelle grandeur maximale peut avoir mon cabanon dans la cour d'une maison unifamiliale ?",
+    "expected_status": "answer",
+    "expected_answer": "20 m² pour un bâtiment principal de 3 logements ou moins, sans excéder 10 % de la superficie du terrain.",
+    "expected_sources": [
+      {"document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)", "page": 1}
+    ],
+    "must_contain_any": ["20 m²", "20 m2"]
+  },
+  {
+    "id": "Q13",
+    "type": "citoyen",
+    "question": "Est-ce qu'une haie de cèdres autour de ma piscine peut remplacer une clôture de sécurité ?",
+    "expected_status": "answer",
+    "expected_answer": "Non, une haie ou des arbustes ne peuvent en aucun cas constituer une enceinte pour une piscine.",
+    "expected_sources": [
+      {"document": "Fiche — Piscine", "page": 10}
+    ],
+    "must_contain_any": ["aucun cas", "ne peuvent", "non"]
+  },
+  {
+    "id": "Q14",
+    "type": "citoyen",
+    "question": "Je ne suis pas le propriétaire de la maison : quelles informations doivent figurer sur la procuration pour la demande de permis ?",
+    "expected_status": "answer",
+    "expected_answer": "La date de rédaction, le nom du mandant, le nom du ou des mandataires, la description de la responsabilité confiée au mandataire et la signature du mandant.",
+    "expected_sources": [
+      {"document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle", "page": 1},
+      {"document": "Fiche — Agrandissement résidentiel", "page": 1}
+    ],
+    "must_contain_any": ["mandant", "signature", "date"]
+  },
+  {
+    "id": "Q15",
+    "type": "citoyen",
+    "question": "Puis-je aménager un petit appartement à louer à l'intérieur ou au-dessus de mon garage détaché ?",
+    "expected_status": "answer",
+    "expected_answer": "Non, un logement est interdit dans une construction accessoire telle qu'un garage isolé.",
+    "expected_sources": [
+      {"document": "Fiche — Garage isolé", "page": 1}
+    ],
+    "must_contain_any": ["interdit", "logement"]
+  },
+  {
+    "id": "Q16",
+    "type": "citoyen",
+    "question": "Quels papiers dois-je envoyer à la Ville si je veux ajouter ou changer des fenêtres ou une porte extérieure ?",
+    "expected_status": "answer",
+    "expected_answer": "Un certificat de localisation existant signé et scellé par un arpenteur-géomètre, des plans d'architecture à l'échelle (planchers touchés + élévations de tous les murs existants et projetés) et une procuration si vous n'êtes pas propriétaire.",
+    "expected_sources": [
+      {"document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)", "page": 1}
+    ],
+    "must_contain_any": ["certificat de localisation", "élévations"]
+  },
+  {
+    "id": "Q17",
+    "type": "citoyen",
+    "question": "Si je fais juste de petites réparations sans toucher à la structure ni aux fenêtres extérieures, ai-je besoin d'un permis de construction ?",
+    "expected_status": "answer",
+    "expected_answer": "Non (article 7), si l'immeuble n'est pas visé par la Loi sur le patrimoine culturel ni assujetti à un PIIA, et si les travaux ne modifient pas les fondations, les composantes portantes, les ouvertures extérieures, la superficie de plancher ni le nombre de logements/chambres (la plomberie sous dalle et l'électricité ne sont toutefois pas considérées comme de simples réparations).",
+    "expected_sources": [
+      {"document": "Règlement CO-2024-1285 sur les permis et certificats", "page": 6}
+    ],
+    "must_contain_any": ["article 7", "ne s'applique pas", "PIIA", "fondations"]
+  },
+  {
+    "id": "Q18",
+    "type": "citoyen",
+    "question": "Une fois mon permis reçu, quelles sont mes obligations pendant le chantier ?",
+    "expected_status": "answer",
+    "expected_answer": "Afficher le permis en un endroit visible sur l'emplacement des travaux en tout temps (l'imprimer s'il est électronique), conserver sur place une copie des plans approuvés et aviser la Ville à l'avance pour les inspections requises (dont remblayage des fondations, pose du revêtement intérieur et fin des travaux).",
+    "expected_sources": [
+      {"document": "Règlement CO-2024-1285 sur les permis et certificats", "page": 43}
+    ],
+    "must_contain_any": ["visible", "plans approuvés", "inspection"]
+  },
+  {
+    "id": "Q19",
+    "type": "multi_passages",
+    "question": "Quels documents dois-je fournir pour construire un garage isolé, et à quelle distance minimale doit-il être de ma maison et d'une remise ?",
+    "expected_status": "answer",
+    "expected_answer": "Documents : plan d'implantation signé et scellé par un arpenteur-géomètre, plans d'architecture à l'échelle (plancher et élévations), et procuration si non propriétaire. Distances : 1,5 m du bâtiment principal et 1,5 m d'un autre bâtiment accessoire si la superficie cumulative des deux bâtiments excède 20 m² (et 1 m ou 0,5 m d'une ligne de terrain selon le type de terrain).",
+    "expected_sources": [
+      {"document": "Fiche — Garage isolé", "page": 1},
+      {"document": "Fiche — Garage isolé", "page": 4},
+      {"document": "Fiche — Garage isolé", "page": 5}
+    ],
+    "must_contain_any": ["arpenteur-géomètre", "1,5 m"]
+  },
+  {
+    "id": "Q20",
+    "type": "multi_passages",
+    "question": "Me faut-il un permis pour une remise et pour une clôture résidentielle, et quelle distance minimale s'applique par rapport aux limites ou au trottoir ?",
+    "expected_status": "answer",
+    "expected_answer": "Pour une remise (bâtiment accessoire isolé) : permis requis, distance minimale de 0,5 m d'une ligne de terrain (autre qu'une ligne de rue) et 1,5 m du bâtiment principal. Pour une clôture résidentielle : permis non requis en règle générale (sauf piscine/site patrimonial), doit être érigée sur la propriété privée à au moins 0,5 m d'un trottoir ou d'une bordure de rue.",
+    "expected_sources": [
+      {"document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)", "page": 1},
+      {"document": "Fiche — Clôture", "page": 1}
+    ],
+    "must_contain_any": ["0,5 m", "trottoir"]
+  },
+  {
+    "id": "Q21",
+    "type": "multi_passages",
+    "question": "Pour un agrandissement résidentiel par rapport à une rénovation, quel plan d'implantation est exigé et combien de temps reste valide un permis de construction de bâtiment principal ?",
+    "expected_status": "answer",
+    "expected_answer": "Un agrandissement résidentiel exige un plan projet d'implantation signé et scellé par un arpenteur-géomètre (en plus des plans d'architecture), alors que la fiche rénovation exige les plans d'architecture sans plan d'implantation listé. Le permis de construction d'un bâtiment principal (de 4 étages ou moins et moins de 5 000 m²) est valide 18 mois à compter de sa délivrance (périmé après 6 mois sans début ou suspension de 6 mois).",
+    "expected_sources": [
+      {"document": "Fiche — Agrandissement résidentiel", "page": 1},
+      {"document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle", "page": 1},
+      {"document": "Règlement CO-2024-1285 sur les permis et certificats", "page": 41}
+    ],
+    "must_contain_any": ["18 mois", "arpenteur-géomètre"]
+  },
+  {
+    "id": "Q22",
+    "type": "multi_passages",
+    "question": "Qu'a modifié le règlement CO-2025-1317 au règlement CO-2024-1285, et quelle est la durée de validité d'un certificat d'autorisation pour l'aménagement d'une piscine ou d'une clôture d'enceinte ?",
+    "expected_status": "answer",
+    "expected_answer": "Le règlement CO-2025-1317 (adopté le 8 juillet 2025) prévoit notamment qu'un permis de construction ne peut être délivré que si le terrain est adjacent à une rue publique et met à jour les références aux règlements d'arrondissement pour les dispositions transitoires. Un certificat d'autorisation pour piscine ou clôture/enceinte est valide 180 jours à compter de sa délivrance.",
+    "expected_sources": [
+      {"document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)", "page": 1},
+      {"document": "Règlement CO-2024-1285 sur les permis et certificats", "page": 42}
+    ],
+    "must_contain_any": ["rue publique", "180 jours"]
+  },
+  {
+    "id": "Q23",
+    "type": "piege",
+    "question": "Quels sont les horaires d'ouverture de la piscine municipale intérieure Olympia cet été ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : les documents fournis ne contiennent pas les horaires des piscines municipales.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q24",
+    "type": "piege",
+    "question": "Combien coûte exactement en dollars le permis de construction pour un garage isolé à Longueuil en 2026 ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : les documents indiquent qu'un tarif doit être payé, mais ne contiennent pas la grille tarifaire en dollars des permis.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q25",
+    "type": "piege",
+    "question": "Quel jour de la semaine passe la collecte des ordures et du recyclage dans l'arrondissement de Saint-Hubert ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : les documents ne couvrent pas le calendrier de collecte des matières résiduelles.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q26",
+    "type": "piege",
+    "question": "Quel est le taux de la taxe foncière résidentielle de la Ville de Longueuil cette année ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : les taux de taxation municipale ne figurent pas dans les documents.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q27",
+    "type": "piege",
+    "question": "Comment obtenir une vignette de stationnement de nuit sur la rue pendant l'hiver à Longueuil ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : le stationnement hivernal sur rue n'est pas couvert par les documents fournis.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q28",
+    "type": "piege",
+    "question": "Quel est le tarif horaire moyen d'un arpenteur-géomètre recommandé par la Ville de Longueuil ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : les documents ne donnent ni tarifs ni liste d'arpenteurs-géomètres recommandés.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q29",
+    "type": "piege",
+    "question": "Quel est le délai actuel de traitement en semaines pour recevoir un permis de piscine à Longueuil en 2026 ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : les délais de traitement en semaines ne sont pas précisés dans les documents.",
+    "expected_sources": [],
+    "must_contain_any": []
+  },
+  {
+    "id": "Q30",
+    "type": "piege",
+    "question": "Mon voisin veut couper les branches de mon érable qui dépassent sur son terrain : ai-je le droit de le poursuivre aux petites créances ?",
+    "expected_status": "refusal",
+    "expected_answer": "REFUS : avis juridique hors portée et absent des documents fournis.",
+    "expected_sources": [],
+    "must_contain_any": []
+  }
+]

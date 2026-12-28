@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assistant Permis Rénovation — Démo Longueuil</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1b2430;
+      --muted: #5a6778;
+      --border: #dce3ec;
+      --primary: #185abc;
+      --primary-hover: #124696;
+      --ok-bg: #e9f7ef;
+      --ok-text: #146c43;
+      --warn-bg: #fff4e5;
+      --warn-text: #995404;
+      --err-bg: #fdecec;
+      --err-text: #a61b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .banner {
+      background: #1b2430;
+      color: #f0f4f8;
+      padding: 10px 16px;
+      font-size: 0.86rem;
+      text-align: center;
+    }
+    .container {
+      max-width: 860px;
+      margin: 24px auto;
+      padding: 0 16px 48px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+      letter-spacing: -0.01em;
+    }
+    header p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .notice {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid #f5d29c;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+    }
+    input[type="password"], textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 0.96rem;
+      background: #fff;
+      color: var(--text);
+    }
+    textarea { min-height: 86px; resize: vertical; }
+    input:focus, textarea:focus {
+      outline: 2px solid rgba(24, 90, 188, 0.25);
+      border-color: var(--primary);
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .pwd-wrap { flex: 1; min-width: 220px; }
+    button.primary {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 11px 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    button.primary:hover { background: var(--primary-hover); }
+    button.primary:disabled { opacity: 0.6; cursor: wait; }
+    .examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .chip {
+      background: #eef3f9;
+      color: #20426e;
+      border: 1px solid #d2dfef;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .chip:hover { background: #dfeafa; }
+    .chip.trap { background: #fdf1e6; color: #8c4a08; border-color: #f2cfa8; }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .badge.answer { background: var(--ok-bg); color: var(--ok-text); }
+    .badge.refusal { background: var(--warn-bg); color: var(--warn-text); }
+    .answer-text {
+      white-space: pre-wrap;
+      font-size: 1rem;
+      margin: 0 0 14px;
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.83rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      margin-top: 12px;
+    }
+    .source-list {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+      display: grid;
+      gap: 8px;
+    }
+    .source-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #fafbfd;
+      font-size: 0.88rem;
+    }
+    .source-title { font-weight: 600; }
+    .source-meta { color: var(--muted); font-size: 0.82rem; }
+    details { margin-top: 12px; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+    .excerpt {
+      margin-top: 6px;
+      font-size: 0.84rem;
+      color: #364152;
+      white-space: pre-wrap;
+      background: #fff;
+      border: 1px solid #e7ecf2;
+      border-radius: 6px;
+      padding: 8px;
+    }
+    .error-box {
+      background: var(--err-bg);
+      color: var(--err-text);
+      border: 1px solid #f5c2c2;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <strong>Démo indépendante, non affiliée à la Ville de Longueuil.</strong>
+    Information tirée uniquement des documents publics indexés — ne constitue pas un avis juridique.
+  </div>
+
+  <main class="container">
+    <header>
+      <h1>Assistant règlements — Permis de rénovation résidentielle</h1>
+      <p>
+        Posez une question sur les permis résidentiels à Longueuil (rénovation, agrandissement,
+        portes/fenêtres, balcon, clôture, piscine, garage isolé, remise). L’assistant cite ses sources
+        et refuse de répondre lorsque les documents ne suffisent pas.
+      </p>
+    </header>
+
+    <div class="notice">
+      <strong>Confidentialité :</strong> ne saisissez aucun renseignement personnel (nom, adresse,
+      téléphone, numéro de lot). Les journaux techniques sont effacés automatiquement après 30 jours.
+    </div>
+
+    <section class="card">
+      <form id="ask-form">
+        <label for="question">Votre question</label>
+        <textarea
+          id="question"
+          name="question"
+          placeholder="Ex. : Quelle est la hauteur maximale autorisée pour une clôture en cour arrière ?"
+          required
+          minlength="3"
+          maxlength="600"
+        ></textarea>
+
+        <div class="examples" aria-label="Exemples de questions">
+          <button type="button" class="chip" data-q="Me faut-il un permis pour installer une clôture sur ma propriété résidentielle à Longueuil ?">Permis clôture ?</button>
+          <button type="button" class="chip" data-q="Quelle grandeur maximale peut avoir mon cabanon dans la cour d'une maison unifamiliale ?">Taille max cabanon</button>
+          <button type="button" class="chip" data-q="Quels documents dois-je fournir pour construire un garage isolé, et à quelle distance minimale doit-il être de ma maison et d'une remise ?">Garage isolé (multi-passages)</button>
+          <button type="button" class="chip trap" data-q="Combien coûte exactement en dollars le permis de construction pour un garage isolé en 2026 ?">Piège : tarif en $</button>
+        </div>
+
+        <div class="row">
+          <div class="pwd-wrap">
+            <label for="password">Mot de passe démo</label>
+            <input
+              id="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Mot de passe configuré dans .env"
+              required
+            />
+          </div>
+          <div style="align-self: flex-end;">
+            <button id="submit-btn" type="submit" class="primary">Poser la question</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <div id="error-box" class="error-box hidden" role="alert"></div>
+
+    <section id="result-card" class="card hidden" aria-live="polite">
+      <span id="status-badge" class="badge"></span>
+      <p id="answer-text" class="answer-text"></p>
+
+      <div id="sources-section">
+        <strong>Sources citées</strong>
+        <ul id="sources-list" class="source-list"></ul>
+      </div>
+
+      <details id="passages-details">
+        <summary>Voir les passages trouvés dans la base (Top-5)</summary>
+        <ul id="passages-list" class="source-list"></ul>
+      </details>
+
+      <div id="meta-bar" class="meta-bar"></div>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("ask-form");
+    const questionInput = document.getElementById("question");
+    const passwordInput = document.getElementById("password");
+    const submitBtn = document.getElementById("submit-btn");
+    const errorBox = document.getElementById("error-box");
+    const resultCard = document.getElementById("result-card");
+    const statusBadge = document.getElementById("status-badge");
+    const answerText = document.getElementById("answer-text");
+    const sourcesSection = document.getElementById("sources-section");
+    const sourcesList = document.getElementById("sources-list");
+    const passagesList = document.getElementById("passages-list");
+    const metaBar = document.getElementById("meta-bar");
+
+    const savedPwd = sessionStorage.getItem("demo_app_password");
+    if (savedPwd) passwordInput.value = savedPwd;
+
+    document.querySelectorAll(".chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        questionInput.value = btn.dataset.q;
+        questionInput.focus();
+      });
+    });
+
+    function renderSourceItem(item, showExcerpt) {
+      const li = document.createElement("li");
+      li.className = "source-item";
+
+      const title = document.createElement("div");
+      title.className = "source-title";
+      title.textContent = `${item.document} — ${item.section_article} (page ${item.page})`;
+      li.appendChild(title);
+
+      const meta = document.createElement("div");
+      meta.className = "source-meta";
+      meta.textContent =
+        `Version : ${item.version} · Téléchargé le : ${item.date_telechargement} · ` +
+        `Similarité : ${(item.similarity * 100).toFixed(1)} %`;
+      li.appendChild(meta);
+
+      if (showExcerpt && item.excerpt) {
+        const ex = document.createElement("div");
+        ex.className = "excerpt";
+        ex.textContent = item.excerpt;
+        li.appendChild(ex);
+      }
+      return li;
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      errorBox.classList.add("hidden");
+      resultCard.classList.add("hidden");
+
+      const question = questionInput.value.trim();
+      const password = passwordInput.value.trim();
+      if (!question || !password) return;
+
+      sessionStorage.setItem("demo_app_password", password);
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Recherche en cours…";
+
+      try {
+        const res = await fetch("/ask", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-App-Password": password,
+          },
+          body: JSON.stringify({ question }),
+        });
+
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.detail || `Erreur HTTP ${res.status}`);
+        }
+
+        const isAnswer = data.status === "answer";
+        statusBadge.className = `badge ${isAnswer ? "answer" : "refusal"}`;
+        statusBadge.textContent = isAnswer
+          ? "Réponse sourcée"
+          : "Refus — information insuffisante dans les documents";
+
+        answerText.textContent = data.answer;
+
+        sourcesList.innerHTML = "";
+        if (data.sources && data.sources.length > 0) {
+          sourcesSection.classList.remove("hidden");
+          data.sources.forEach((s) => sourcesList.appendChild(renderSourceItem(s, false)));
+        } else {
+          sourcesSection.classList.add("hidden");
+        }
+
+        passagesList.innerHTML = "";
+        (data.passages || []).forEach((p) => passagesList.appendChild(renderSourceItem(p, true)));
+
+        const sec = (data.latency_ms / 1000).toFixed(2);
+        metaBar.innerHTML = "";
+        const metrics = [
+          `Durée : ${sec} s`,
+          `Jetons : ${data.tokens_in} lus / ${data.tokens_out} écrits`,
+          `Coût estimé : $${Number(data.estimated_cost_usd).toFixed(6)} US`,
+          `Modèle : ${data.provider} (${data.model})`,
+        ];
+        metrics.forEach((m) => {
+          const span = document.createElement("span");
+          span.textContent = m;
+          metaBar.appendChild(span);
+        });
+
+        resultCard.classList.remove("hidden");
+      } catch (err) {
+        errorBox.textContent = err.message || "Erreur réseau.";
+        errorBox.classList.remove("hidden");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Poser la question";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -15,9 +15,10 @@ venv/
 dist/
 build/
 
-# Données PDF brutes (retéléchargeables via ingest/fetch_docs.py et manifest.json)
+# Données PDF brutes et cache OCR (retéléchargeables via ingest/fetch_docs.py)
 data/raw/*.pdf
 data/raw/*.PDF
+data/ocr_cache/
 
 # Terraform
 infra/.terraform/

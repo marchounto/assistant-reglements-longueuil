@@ -65,7 +65,9 @@ class BedrockLLMProvider(LLMProvider):
         user_prompt: str,
         max_tokens: int = 800,
         temperature: float = 0.0,
+        json_mode: bool = False,
     ) -> LLMResult:
+        _ = json_mode  # Bedrock Claude suit le schéma JSON imposé dans le prompt système
         resp = self._client.converse(
             modelId=self.model_name,
             system=[{"text": system_prompt}],

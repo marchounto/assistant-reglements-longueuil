@@ -59,5 +59,6 @@ class LLMProvider(ABC):
         user_prompt: str,
         max_tokens: int = 800,
         temperature: float = 0.0,
+        json_mode: bool = False,
     ) -> LLMResult:
         """Exécute un appel LLM déterministe et retourne le texte + les métriques."""

@@ -1,0 +1,32 @@
+stages:
+  - lint
+  - test
+  - infra
+
+variables:
+  UV_CACHE_DIR: "$CI_PROJECT_DIR/.cache/uv"
+
+lint:
+  stage: lint
+  image: ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+  script:
+    - uv sync --frozen
+    - uv run ruff check .
+
+test:
+  stage: test
+  image: ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+  script:
+    - uv sync --frozen
+    - uv run pytest -q
+
+terraform_validate:
+  stage: infra
+  image:
+    name: hashicorp/terraform:1.9
+    entrypoint: [""]
+  script:
+    - cd infra
+    - terraform fmt -check -recursive
+    - terraform init -backend=false
+    - terraform validate

@@ -1,5 +1,6 @@
 """Implémentation Google Gemini API (Free Tier 0 $) avec vecteurs 1024 dim."""
 
+import re
 import time
 from collections.abc import Callable
 
@@ -17,8 +18,20 @@ from app.providers.base import (
 )
 
 
-def _retry_rate_limit[T](fn: Callable[[], T], max_attempts: int = 5, base_delay: float = 2.0) -> T:
-    """Retry exponentiel sur les erreurs 429 / 503 fréquentes sur le Free Tier."""
+def _parse_retry_delay(err: Exception, fallback: float) -> float:
+    """Extrait le délai conseillé par Gemini (ex: 'Please retry in 35.8s')."""
+    msg = str(err)
+    match = re.search(r"retry in (\d+(?:\.\d+)?)s", msg, re.IGNORECASE)
+    if match:
+        return min(float(match.group(1)) + 2.0, 90.0)
+    match2 = re.search(r"'retryDelay':\s*'(\d+)s'", msg)
+    if match2:
+        return min(float(match2.group(1)) + 2.0, 90.0)
+    return fallback
+
+
+def _retry_rate_limit[T](fn: Callable[[], T], max_attempts: int = 8, base_delay: float = 5.0) -> T:
+    """Retry intelligent sur les erreurs 429 / 503 du Free Tier en respectant retryDelay."""
     last_err: Exception | None = None
     for attempt in range(max_attempts):
         try:
@@ -27,7 +40,8 @@ def _retry_rate_limit[T](fn: Callable[[], T], max_attempts: int = 5, base_delay:
             last_err = err
             code = getattr(err, "code", None)
             if code in (429, 500, 503) and attempt < max_attempts - 1:
-                time.sleep(base_delay * (2**attempt))
+                delay = _parse_retry_delay(err, fallback=base_delay * (2**attempt))
+                time.sleep(delay)
                 continue
             raise
     assert last_err is not None
@@ -112,16 +126,20 @@ class GeminiLLMProvider(LLMProvider):
         user_prompt: str,
         max_tokens: int = 800,
         temperature: float = 0.0,
+        json_mode: bool = False,
     ) -> LLMResult:
+        cfg_kwargs: dict = {
+            "system_instruction": system_prompt,
+            "temperature": temperature,
+            "max_output_tokens": max_tokens,
+        }
+        if json_mode:
+            cfg_kwargs["response_mime_type"] = "application/json"
         resp = _retry_rate_limit(
             lambda: self._client.models.generate_content(
                 model=self.model_name,
                 contents=user_prompt,
-                config=types.GenerateContentConfig(
-                    system_instruction=system_prompt,
-                    temperature=temperature,
-                    max_output_tokens=max_tokens,
-                ),
+                config=types.GenerateContentConfig(**cfg_kwargs),
             )
         )
         usage = getattr(resp, "usage_metadata", None)

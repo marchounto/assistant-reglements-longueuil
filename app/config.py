@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     # Gemini API (Google AI Studio - Free Tier 0 $)
     gemini_api_key: str = ""
     gemini_embedding_model: str = "gemini-embedding-001"
-    gemini_llm_model: str = "gemini-2.5-flash"
+    gemini_llm_model: str = "gemini-3.5-flash-lite"
     gemini_is_free_tier: bool = True
 
     # AWS Bedrock (ca-central-1)
@@ -39,8 +39,8 @@ class Settings(BaseSettings):
     # Paramètres RAG & refus
     embedding_dimensions: int = 1024
     top_k: int = 5
-    similarity_threshold: float = 0.45
-    use_hybrid_search: bool = False
+    similarity_threshold: float = 0.645
+    use_hybrid_search: bool = True
 
     # Sécurité & rétention
     app_password: str = "changer-ce-mot-de-passe-demo"

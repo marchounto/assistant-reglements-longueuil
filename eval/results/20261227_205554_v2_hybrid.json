@@ -1,0 +1,2192 @@
+{
+  "timestamp": "2026-12-28T01:55:54.305788+00:00",
+  "tag": "v2_hybrid",
+  "provider": "gemini",
+  "embedding_model": "gemini-embedding-001",
+  "llm_model": "gemini-3.5-flash-lite",
+  "similarity_threshold": 0.645,
+  "use_hybrid_search": true,
+  "top_k": 5,
+  "metrics": {
+    "normal_total": 22,
+    "normal_retrieval_hits": 22,
+    "normal_answered": 21,
+    "normal_false_refusals": 1,
+    "normal_cited_hits": 20,
+    "normal_auto_pass": 20,
+    "traps_total": 8,
+    "traps_refused": 8,
+    "latency_median_ms": 1719,
+    "latency_max_ms": 9345,
+    "total_cost_usd": 0.0
+  },
+  "records": [
+    {
+      "id": "Q01",
+      "type": "directe",
+      "question": "Me faut-il un permis pour installer une clôture sur ma propriété résidentielle à Longueuil ?",
+      "expected_status": "answer",
+      "expected_answer": "En règle générale, aucun permis n'est requis pour une clôture résidentielle, mais un certificat d'autorisation peut être exigé selon la nature ou la localisation (ex. enceinte de piscine, site patrimonial cité hors cour arrière, ou usage autre que résidentiel).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Clôture",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document « Fiche — Clôture », section Normes applicables, page 1, un certificat d’autorisation pourrait être requis pour effectuer l’installation d’une clôture, selon la nature des travaux ou leur localisation.",
+      "top_similarity": 0.7085,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1966,
+      "tokens_in": 2219,
+      "tokens_out": 76,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Clôture",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.6995,
+          "excerpt": "[Normes applicables]\nLe Code civil du Québec devra également être respecté. Pour plus\nd’information, veuillez consulter legisquebec.gouv.qc.ca.\nProhibés Les matériaux et types de clôtures suivants sont prohibés :\n– Les panneaux de bois de type contreplaqué ou aggloméré et\nautres panneaux similaires ;\n– Le fil de fer barbelé ;\n– La clôture électrifiée.\nAttention D’autres dispositions sont applicables concernant la sécurité\ndes piscines, les pou..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.7085
+        },
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7078
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.7032
+        },
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.6995
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6984
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "type": "directe",
+      "question": "Quelle est la hauteur maximale autorisée pour une clôture en cour arrière ?",
+      "expected_status": "answer",
+      "expected_answer": "2 m du niveau du sol (ou 2,5 m d'une ligne de terrain adjacente à une bande tampon requise sur un terrain voisin d'un usage autre que résidentiel).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Clôture",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "La hauteur maximale autorisée pour une clôture est fixée à 2 m du niveau du sol (selon le document « Fiche — Clôture », section Normes applicables, p. 1). Elle peut toutefois être fixée à 2,5 m du niveau du sol d'une ligne de terrain adjacente à une bande tampon requise sur un terrain voisin d'un usage autre que résidentiel (selon le même document, p. 1).",
+      "top_similarity": 0.7599,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 2039,
+      "tokens_in": 2313,
+      "tokens_out": 131,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Clôture",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7599,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nImplantation* En cours latérales et a..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7599
+        },
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7169
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.6923
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Description",
+          "page": 3,
+          "similarity": 0.6867
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.6819
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "type": "directe",
+      "question": "Quels matériaux ou types de clôtures sont prohibés à Longueuil ?",
+      "expected_status": "answer",
+      "expected_answer": "Les panneaux de bois de type contreplaqué ou aggloméré (et similaires), le fil de fer barbelé et la clôture électrifiée.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Clôture",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document « Fiche — Clôture », section Normes applicables, page 1, les matériaux et types de clôtures suivants sont prohibés :\n– Les panneaux de bois de type contreplaqué ou aggloméré et autres panneaux similaires ;\n– Le fil de fer barbelé ;\n– La clôture électrifiée.",
+      "top_similarity": 0.7362,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1161,
+      "tokens_in": 2506,
+      "tokens_out": 104,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Clôture",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7287,
+          "excerpt": "[Normes applicables]\nLe Code civil du Québec devra également être respecté. Pour plus\nd’information, veuillez consulter legisquebec.gouv.qc.ca.\nProhibés Les matériaux et types de clôtures suivants sont prohibés :\n– Les panneaux de bois de type contreplaqué ou aggloméré et\nautres panneaux similaires ;\n– Le fil de fer barbelé ;\n– La clôture électrifiée.\nAttention D’autres dispositions sont applicables concernant la sécurité\ndes piscines, les pou..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7362
+        },
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7287
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 9,
+          "similarity": 0.6862
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 10,
+          "similarity": 0.6767
+        },
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.669
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "type": "directe",
+      "question": "Quelle est la superficie maximale autorisée pour un garage isolé sur un terrain résidentiel ?",
+      "expected_status": "answer",
+      "expected_answer": "50 m², sans excéder 10 % de la superficie du terrain (et pour un bâtiment principal de 4 logements et plus, la superficie cumulative de tous les bâtiments accessoires est fixée à 80 m²).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "La superficie maximale autorisée pour un garage isolé est fixée à 50 m², sans excéder 10 % de la superficie du terrain. De plus, pour un bâtiment principal qui comporte 4 logements et plus, la superficie cumulative de tous les bâtiments accessoires est fixée à 80 m² (Fiche — Garage isolé, section « Normes applicables », p. 1 et 2).",
+      "top_similarity": 0.7801,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 2494,
+      "tokens_in": 2673,
+      "tokens_out": 116,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7801,
+          "excerpt": "[Normes applicables]\nNormes applicables\nGarage\nFixée à 50 m² ; isolé\n1,5 m Sans excéder 10 % de la superficie du terrain :\nmin.\n– Pour un bâtiment principal qui comporte 4 Cour arrière\nlogements et plus, la superficie cumulative de tous adj. à une rue\nles bâtiments accessoires est fixée à 80 m². 1,5 m\nmin.\n1,5 m\nmin.\n1,5 m\nmin.\n4,5 m du niveau du sol (sans excéder la hauteur du\nbâtiment principal) ;\nLe mur extérieur est fixé à 3,5 m du niveau..."
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7787,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nNombre maximal autorisé 1 par terrain..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7801
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7787
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Description",
+          "page": 3,
+          "similarity": 0.7703
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Description",
+          "page": 2,
+          "similarity": 0.753
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7421
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "type": "directe",
+      "question": "Quelle est la hauteur maximale de la porte donnant accès aux véhicules pour un garage isolé ?",
+      "expected_status": "answer",
+      "expected_answer": "2,75 m (pour une hauteur totale maximale du garage de 4,5 m et un mur extérieur maximal de 3,5 m).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "La hauteur de la porte donnant accès aux véhicules pour un garage isolé est fixée à 2,75 m (selon la « Fiche — Garage isolé », section Normes applicables / Description, p. 1, 2 et 3).",
+      "top_similarity": 0.7713,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 4089,
+      "tokens_in": 2149,
+      "tokens_out": 93,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Description",
+          "page": 3,
+          "similarity": 0.7713,
+          "excerpt": "[Description]\nHauteur 4,5 m du niveau du sol (sans excéder la hauteur du\nmaximale bâtiment principal) ;\nLe mur extérieur est fixé à 3,5 m du niveau du sol\n(excluant un mur de pignon) ;\nLa hauteur de la porte donnant accès aux véhicules\nest fixée à 2,75 m.\nRevêtement Matériaux des classes A, B, C, D et E (se référer au\nextérieur règlement de zonage).\nTerrain transversal\nParticularités L’aménagement d’une allée d’accès conforme aux\nnormes applic..."
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7544,
+          "excerpt": "[Normes applicables]\nNormes applicables\nGarage\nFixée à 50 m² ; isolé\n1,5 m Sans excéder 10 % de la superficie du terrain :\nmin.\n– Pour un bâtiment principal qui comporte 4 Cour arrière\nlogements et plus, la superficie cumulative de tous adj. à une rue\nles bâtiments accessoires est fixée à 80 m². 1,5 m\nmin.\n1,5 m\nmin.\n1,5 m\nmin.\n4,5 m du niveau du sol (sans excéder la hauteur du\nbâtiment principal) ;\nLe mur extérieur est fixé à 3,5 m du niveau..."
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.732,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nNombre maximal autorisé 1 par terrain..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Description",
+          "page": 3,
+          "similarity": 0.7713
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7544
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.732
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.7117
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 3,
+          "similarity": 0.7071
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "type": "directe",
+      "question": "À partir de quelle profondeur d'eau un bassin extérieur est-il considéré comme une piscine nécessitant un permis ?",
+      "expected_status": "answer",
+      "expected_answer": "60 cm ou plus de profondeur d'eau (à l'exclusion d'un bain à remous ou d'une cuve thermale d'une capacité maximale de 2 000 L).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Piscine",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document « Fiche — Piscine », section « Description », p. 1 (ainsi que la section « 1. CHAMPS D’APPLICATION », p. 6), un bassin artificiel extérieur est considéré comme une piscine (et nécessite un permis municipal pour sa construction selon la section « CONTEXTE », p. 5) lorsque sa profondeur d’eau est de 60 cm ou plus.",
+      "top_similarity": 0.7417,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1474,
+      "tokens_in": 1995,
+      "tokens_out": 125,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Piscine",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Description",
+          "page": 1,
+          "similarity": 0.7417,
+          "excerpt": "[Description]\nDescription\nBassin artificiel extérieur, permanent ou temporaire, destiné à la baignade, dont la profondeur d’eau est de 60 cm ou plus et qui n’est pas visé par\nle Règlement sur la sécurité dans les bains publics (chapitre B-1.1, r. 11), à l’exclusion d’un bain à remous ou d’une cuve thermale\nlorsque leur capacité n’excède pas 2000 L."
+        },
+        {
+          "document": "Fiche — Piscine",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "1. CHAMPS D’APPLICATION",
+          "page": 6,
+          "similarity": 0.7343,
+          "excerpt": "[1. CHAMPS D’APPLICATION]\n1. CHAMPS D’APPLICATION\n(ART. 1)\nAux fins de l’application du Règlement, une piscine est un bassin\nartificiel extérieur :\n permanent ou temporaire;\n destiné à la baignade;\n dont la profondeur d’eau est de 60 cm ou plus;\n qui n’est pas visé par le Règlement sur la sécurité\ndans les bains publics;\n qui n’est pas un bain à remous ou une cuve thermale\nde 2 000 litres ou moins.\nÀ l’intérieur de ce cadre, le Règlement..."
+        },
+        {
+          "document": "Fiche — Piscine",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "CONTEXTE",
+          "page": 5,
+          "similarity": 0.6734,
+          "excerpt": "[CONTEXTE]\nen juillet 2010. Il vise essentiellement à contrôler l’accès des jeunes enfants aux piscines\nrésidentielles. Il prévoit qu’un permis municipal est requis pour les travaux relatifs\nà la construction d’une piscine et de ses installations (terrasse, plateforme, enceinte).\nAdopté en 2010, le Règlement accordait un droit acquis aux piscines existantes au moment\nde son entrée en vigueur. Les propriétaires de ces piscines n’avaient donc pa..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "Description",
+          "page": 1,
+          "similarity": 0.7417
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "1. CHAMPS D’APPLICATION",
+          "page": 6,
+          "similarity": 0.7343
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 8,
+          "similarity": 0.6757
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "2. ENTRÉE ET SORTIE DE L’EAU",
+          "page": 8,
+          "similarity": 0.6751
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "CONTEXTE",
+          "page": 5,
+          "similarity": 0.6734
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "type": "directe",
+      "question": "Quelle est la distance minimale à respecter entre une piscine résidentielle et une ligne de terrain ?",
+      "expected_status": "answer",
+      "expected_answer": "0,5 m d'une ligne de terrain.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Piscine",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document « Fiche — Piscine », section Normes applicables, page 1, la distance minimale à respecter entre la piscine et une ligne de terrain est de 0,5 m.",
+      "top_similarity": 0.7454,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1086,
+      "tokens_in": 2274,
+      "tokens_out": 72,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Piscine",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7454,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nImplantation En cour latérale et arri..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7454
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "OU DE LA PISCINE",
+          "page": 16,
+          "similarity": 0.7005
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "DE LA PISCINE",
+          "page": 15,
+          "similarity": 0.698
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 7. -Contenu additionnel de la demande de permis de construction relatif à",
+          "page": 20,
+          "similarity": 0.6941
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 8,
+          "similarity": 0.6938
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "type": "directe",
+      "question": "Quelle est la hauteur minimale exigée pour l'enceinte autour d'une piscine creusée ?",
+      "expected_status": "answer",
+      "expected_answer": "Une enceinte doit avoir une hauteur minimale de 1,2 m en tout point à partir du sol.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Piscine",
+          "page": 8
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document « Fiche — Piscine », section 3.1 ENCEINTE, page 8, une enceinte doit avoir une hauteur minimale de 1,2 m en tout point à partir du sol.",
+      "top_similarity": 0.7962,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1628,
+      "tokens_in": 2350,
+      "tokens_out": 75,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Piscine",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "3.1 ENCEINTE",
+          "page": 8,
+          "similarity": 0.7962,
+          "excerpt": "[3.1 ENCEINTE]\n3.1 ENCEINTE\n(ART. 3 ET 4)\nLes piscines suivantes doivent être entourées d’une enceinte Exemple d'escalier permettant d'entrer et de sortir de l'eau.\nde manière à en protéger l’accès :\n les piscines creusées et semi-creusées;\n les piscines hors terre dont la hauteur de la paroi est de moins\nde 1,2 m à un point quelconque par rapport au sol;\n les piscines démontables dont la hauteur de la paroi\nest de moins de 1,4 m.\nm\nUne enc..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 8,
+          "similarity": 0.7962
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "OU DÉMONTABLE",
+          "page": 12,
+          "similarity": 0.748
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "D’UNE ENCEINTE",
+          "page": 13,
+          "similarity": 0.7407
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 10,
+          "similarity": 0.7383
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 9,
+          "similarity": 0.7357
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "type": "directe",
+      "question": "Quelle est la durée de validité d'un permis de construction visant un bâtiment accessoire ?",
+      "expected_status": "answer",
+      "expected_answer": "12 mois à compter de sa délivrance (périmé après 6 mois si les travaux ne sont pas commencés ou suspendus pendant 6 mois continus).",
+      "expected_sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 41
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document Règlement CO-2024-1285 sur les permis et certificats, CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction, page 41, le permis de construction délivré en vertu de l'article 6 visant des travaux relatifs à un bâtiment accessoire est valide pour une durée de 12 mois à compter de sa délivrance.",
+      "top_similarity": 0.7748,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 3210,
+      "tokens_in": 2039,
+      "tokens_out": 139,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction",
+          "page": 41,
+          "similarity": 0.7748,
+          "excerpt": "[CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction]\n§ 2. - Durée de validité du permis de construction\nLe permis de construction délivré en vertu de l'article 6 visant des\ntravaux relatifs à un bâtiment principal est valide, à compter de sa délivrance,\npour la durée suivante :\n'une partie de bâtiment qui possède plus de 4 étages ou une superficie d\nplancher de 5 000 m'..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction",
+          "page": 41,
+          "similarity": 0.7748
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction",
+          "page": 42,
+          "similarity": 0.7199
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE I (DÉFINITIONS)",
+          "page": 2,
+          "similarity": 0.7119
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 5,
+          "similarity": 0.6965
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Durée de validité du permis de lotissement",
+          "page": 41,
+          "similarity": 0.6945
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "type": "directe",
+      "question": "Quelle est la taille maximale par fichier PDF acceptée lors d'une demande de permis en ligne à Longueuil ?",
+      "expected_status": "answer",
+      "expected_answer": "10 Mo maximum en format PDF sur permisenligne.longueuil.quebec.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "page": 1
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "page": 1
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 5
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "La taille maximale acceptée pour les documents en format PDF lors d'un dépôt de demande en ligne est de 10 Mo, tel qu'indiqué dans le document Fiche — Garage isolé, section Aide-mémoire, page 5.",
+      "top_similarity": 0.7403,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 3182,
+      "tokens_in": 1763,
+      "tokens_out": 78,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Aide-mémoire ",
+          "page": 5,
+          "similarity": 0.7403,
+          "excerpt": "[Aide-mémoire ]\nAide-mémoire :\nDéposer votre demande en ligne à https://permisenligne.\nlongueuil.quebec accompagnée de documents en format\nPDF (max 10 Mo) :"
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Aide-mémoire ",
+          "page": 5,
+          "similarity": 0.7403
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6965
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6823
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.6808
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 5,
+          "similarity": 0.6666
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "type": "citoyen",
+      "question": "Je veux construire ou refaire ma terrasse surélevée à plus de 1,5 m du sol : quels documents dois-je fournir pour le permis ?",
+      "expected_status": "answer",
+      "expected_answer": "Un certificat de localisation existant présentant l'implantation du balcon ou de la galerie, des plans d'architecture à l'échelle, et une procuration si vous n'êtes pas le propriétaire.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Pour une demande de permis concernant un balcon, une galerie, un perron et autre plate-forme à plus de 1,5 m du sol, vous devez déposer les documents obligatoires suivants (au format PDF de 10 Mo maximum) selon le document « Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol », section « Documents obligatoires (format PDF de 10 Mo maximum) », p. 1 :\n\n- **Implantation** : Un certificat de localisation existant présentant l’implantation du balcon ou de la galerie.\n- **Architecture** : Des plans d’architecture du balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol, à l’échelle.\n- **Procuration** (si vous n’êtes pas le propriétaire de l’immeuble) : Une procuration comprenant la date de sa rédaction, le nom du mandant, le nom du ou des mandataires, la description de la responsabilité confiée au mandataire et la signature du mandant.\n\nDe plus, selon la section « Autres demandes pouvant être exigées », p. 1 de la même fiche, d'autres éléments peuvent être exigés si votre projet implique l'abattage d'arbres ou si certaines zones sont assujetties à un plan d’implantation et d’intégration architecturale (PIIA).",
+      "top_similarity": 0.7709,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 3095,
+      "tokens_in": 2113,
+      "tokens_out": 338,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7709,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nImplantation Certificat de localisation existant présentant l’implantation du balcon ou de la galerie.\nArchitecture Des plans d’architecture du balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol, à l’échelle.\nProcuration Si vous n’êtes pas le propriétaire de l’immeuble, une procuration sera requise, comprenant les élémen..."
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Autres demandes pouvant être exigées",
+          "page": 1,
+          "similarity": 0.7182,
+          "excerpt": "[Autres demandes pouvant être exigées]\nAutres demandes pouvant être exigées\nAbattage Si votre projet implique l’abattage d’arbre(s).\nPIIA Certaines zones sont assujetties à un plan d’implantation et d’intégration architecturale (PIIA), et ce préalablement à\nl’obtention de permis et certificats."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7709
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.7619
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "section_article": "Autres demandes pouvant être exigées",
+          "page": 1,
+          "similarity": 0.7182
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 2. - Contenu additionnel de la demande de permis de construction relatif à",
+          "page": 16,
+          "similarity": 0.6776
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 2. - Contenu additionnel de la demande de permis de construction relatif à",
+          "page": 16,
+          "similarity": 0.6701
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "type": "citoyen",
+      "question": "Quelle grandeur maximale peut avoir mon cabanon dans la cour d'une maison unifamiliale ?",
+      "expected_status": "answer",
+      "expected_answer": "20 m² pour un bâtiment principal de 3 logements ou moins, sans excéder 10 % de la superficie du terrain.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Pour un bâtiment principal de 3 logements ou moins (comme une maison unifamiliale), la superficie maximale autorisée pour un bâtiment accessoire (remise/cabanon) est fixée à 20 m², sans excéder 10 % de la superficie du terrain (source : « Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique) », section « Normes applicables », p. 1).",
+      "top_similarity": 0.7541,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 974,
+      "tokens_in": 2681,
+      "tokens_out": 129,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7541,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nNombre maximal Non limité.\nautorisé\nS..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7541
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.751
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7465
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7413
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7224
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "type": "citoyen",
+      "question": "Est-ce qu'une haie de cèdres autour de ma piscine peut remplacer une clôture de sécurité ?",
+      "expected_status": "answer",
+      "expected_answer": "Non, une haie ou des arbustes ne peuvent en aucun cas constituer une enceinte pour une piscine.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Piscine",
+          "page": 10
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Non, une haie ou des arbustes ne peuvent en aucun cas constituer une enceinte de sécurité pour une piscine (Fiche — Piscine, section 3.1 ENCEINTE, p. 10).",
+      "top_similarity": 0.765,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 2127,
+      "tokens_in": 2333,
+      "tokens_out": 72,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Piscine",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "3.1 ENCEINTE",
+          "page": 10,
+          "similarity": 0.765,
+          "excerpt": "[3.1 ENCEINTE]\nRèglement sur la sécurité\ndes piscines résidentielles 9\nGuide d'application à l'intention\ndes officiers municipaux\nHaies et arbustes\nUne haie ou des arbustes ne peuvent en aucun cas constituer\nune enceinte.\nCas particulier : clôture amovible\nL’installation d’une clôture amovible de type Pool Guard ou Enfant\nSécure n’est pas interdite, si elle respecte les caractéristiques\nprévues par le Règlement.\nBien qu’amovible, une telle clô..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 10,
+          "similarity": 0.765
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 9,
+          "similarity": 0.7163
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "Article 3",
+          "page": 4,
+          "similarity": 0.7069
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "ET STRUCTURES FIXES",
+          "page": 15,
+          "similarity": 0.6997
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "3.1 ENCEINTE",
+          "page": 8,
+          "similarity": 0.6993
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "type": "citoyen",
+      "question": "Je ne suis pas le propriétaire de la maison : quelles informations doivent figurer sur la procuration pour la demande de permis ?",
+      "expected_status": "answer",
+      "expected_answer": "La date de rédaction, le nom du mandant, le nom du ou des mandataires, la description de la responsabilité confiée au mandataire et la signature du mandant.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "page": 1
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Si vous n'êtes pas le propriétaire de l'immeuble, une procuration est requise et doit comprendre les éléments suivants :\n– La date de sa rédaction ;\n– Le nom du mandant ;\n– Le nom du ou des mandataires ;\n– La description de la responsabilité confiée au mandataire ;\n– La signature du mandant.\n\nRéférences :\n- « Fiche — Rénovation intérieure et/ou extérieure résidentielle », Documents obligatoires (format PDF de 10 Mo maximum), p. 1\n- « Fiche — Agrandissement résidentiel », Documents obligatoires (format PDF de 10 Mo maximum), p. 1\n- « Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol », Documents obligatoires (format PDF de 10 Mo maximum), p. 1\n- « Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s) », Documents obligatoires (format PDF de 10 Mo maximum), p. 1",
+      "top_similarity": 0.7168,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1810,
+      "tokens_in": 1635,
+      "tokens_out": 277,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7044,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nArchitecture Des plans d’architecture à l’échelle comprenant minimalement :\n– Chacun des planchers touchés par les travaux (existants et projetés) ;\n– Si les travaux sont extérieurs :\n• Les élévations de tous les murs (existants et projetés).\nProcuration Si vous n’êtes pas le propriétaire de l’immeuble, une procuration sera requise, comp..."
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.6946,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nImplantation Un plan projet d’implantation signé et scellé par un arpenteur-géomètre.\nArchitecture Des plans d’architectures à l’échelle comprenant minimalement :\n– Chacun des planchers touchés par les travaux (existant et projetés) ;\n– Les élévations de tous les murs (existant et projetés).\nProcuration Si vous n’êtes pas le propriétaire..."
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.6821,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nImplantation Certificat de localisation existant présentant l’implantation du balcon ou de la galerie.\nArchitecture Des plans d’architecture du balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol, à l’échelle.\nProcuration Si vous n’êtes pas le propriétaire de l’immeuble, une procuration sera requise, comprenant les élémen..."
+        },
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.681,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nImplantation Certificat de localisation existant signé et scellé par un arpenteur-géomètre.\nArchitecture Des plans d’architecture à l’échelle comprenant minimalement :\n– Chacun des planchers touchés par les travaux (existant et projetés) ;\n– Les élévations de tous les murs (existants et projetés).\nProcuration Si vous n’êtes pas le propri..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE X (DISPOSITIONS TRANSITOIRES) — § 2. - Documents minimalement requis pour toute demande — Article 105",
+          "page": 51,
+          "similarity": 0.7168
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7044
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.6946
+        },
+        {
+          "document": "Fiche — Balcon, galerie, perron et autre plate-forme à plus de 1,5 m du sol",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.6821
+        },
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.681
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "type": "citoyen",
+      "question": "Puis-je aménager un petit appartement à louer à l'intérieur ou au-dessus de mon garage détaché ?",
+      "expected_status": "answer",
+      "expected_answer": "Non, un logement est interdit dans une construction accessoire telle qu'un garage isolé.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Non, il est interdit d'aménager un logement dans une construction accessoire, tel qu'indiqué dans le document « Fiche — Garage isolé », section « Normes applicables », page 3 (« Un logement est interdit dans une construction accessoire. »).",
+      "top_similarity": 0.6763,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": false,
+      "latency_ms": 1159,
+      "tokens_in": 2438,
+      "tokens_out": 84,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.6741,
+          "excerpt": "[Normes applicables]\nNormes applicables\nGarage\nFixée à 50 m² ; isolé\n1,5 m Sans excéder 10 % de la superficie du terrain :\nmin.\n– Pour un bâtiment principal qui comporte 4 Cour arrière\nlogements et plus, la superficie cumulative de tous adj. à une rue\nles bâtiments accessoires est fixée à 80 m². 1,5 m\nmin.\n1,5 m\nmin.\n1,5 m\nmin.\n4,5 m du niveau du sol (sans excéder la hauteur du\nbâtiment principal) ;\nLe mur extérieur est fixé à 3,5 m du niveau..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Description",
+          "page": 3,
+          "similarity": 0.6763
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.6744
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.6741
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 5,
+          "similarity": 0.6656
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.6629
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "type": "citoyen",
+      "question": "Quels papiers dois-je envoyer à la Ville si je veux ajouter ou changer des fenêtres ou une porte extérieure ?",
+      "expected_status": "answer",
+      "expected_answer": "Un certificat de localisation existant signé et scellé par un arpenteur-géomètre, des plans d'architecture à l'échelle (planchers touchés + élévations de tous les murs existants et projetés) et une procuration si vous n'êtes pas propriétaire.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Pour le traitement d'une demande de permis d'ajout, modification ou retrait de porte(s) et/ou fenêtre(s), vous devez déposer les documents obligatoires suivants (au format PDF de 10 Mo maximum) :\n\n- **Implantation** : Un certificat de localisation existant signé et scellé par un arpenteur-géomètre (selon le document « Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s) », section « Documents obligatoires (format PDF de 10 Mo maximum) », p. 1).\n- **Architecture** : Des plans d'architecture à l'échelle comprenant minimalement chacun des planchers touchés par les travaux (existant et projetés) ainsi que les élévations de tous les murs (existants et projetés) (selon le document « Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s) », section « Documents obligatoires (format PDF de 10 Mo maximum) », p. 1).\n- **Procuration** : Si vous n'êtes pas le propriétaire de l'immeuble, une procuration est requise comprenant la date de sa rédaction, le nom du mandant, le nom du ou des mandataires, la description de la responsabilité confiée au mandataire et la signature du mandant (selon le document « Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s) », section « Documents obligatoires (format PDF de 10 Mo maximum) », p. 1).\n\nNotez qu'une demande incomplète ne sera pas traitée (selon le document « Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s) », section « Procédure », p. 1).",
+      "top_similarity": 0.7533,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 9345,
+      "tokens_in": 1785,
+      "tokens_out": 429,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7533,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nImplantation Certificat de localisation existant signé et scellé par un arpenteur-géomètre.\nArchitecture Des plans d’architecture à l’échelle comprenant minimalement :\n– Chacun des planchers touchés par les travaux (existant et projetés) ;\n– Les élévations de tous les murs (existants et projetés).\nProcuration Si vous n’êtes pas le propri..."
+        },
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.7528,
+          "excerpt": "[Procédure]\nAJOUT, MODIFICATION OU RETRAIT Fiche d’information simplifiée\nDE PORTE(S) ET/OU FENÊTRE(S)\nProcédure\nToute demande de permis peut être faite à partir du site internet de la Ville de Longueuil sur le service de permis en ligne à :\nhttps://permisenligne.longueuil.quebec/\nLors de la saisie de votre demande, nous vous invitons à sélectionner les éléments suivants :\nCatégorie : construction et/ou rénovation résidentielle ;\nNature de la..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7533
+        },
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.7528
+        },
+        {
+          "document": "Fiche — Ajout, modification ou retrait de porte(s) et/ou fenêtre(s)",
+          "section_article": "Autres demandes pouvant être exigées",
+          "page": 1,
+          "similarity": 0.7303
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.6894
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6801
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "type": "citoyen",
+      "question": "Si je fais juste de petites réparations sans toucher à la structure ni aux fenêtres extérieures, ai-je besoin d'un permis de construction ?",
+      "expected_status": "answer",
+      "expected_answer": "Non (article 7), si l'immeuble n'est pas visé par la Loi sur le patrimoine culturel ni assujetti à un PIIA, et si les travaux ne modifient pas les fondations, les composantes portantes, les ouvertures extérieures, la superficie de plancher ni le nombre de logements/chambres (la plomberie sous dalle et l'électricité ne sont toutefois pas considérées comme de simples réparations).",
+      "expected_sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 6
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon le document « Règlement CO-2024-1285 sur les permis et certificats », CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction, page 5 et 6, l'article 6 indique qu'il est interdit de procéder à des travaux relatifs à un bâtiment sans obtenir au préalable un permis de construction (notamment pour la rénovation, la réparation ou la transformation). Toutefois, l'article 7 (p. 5-6) précise que l'article 6 ne s'applique pas aux travaux de réparation qui rencontrent plusieurs conditions, notamment :\n- Ils ne concernent pas un immeuble visé par les articles 138 à 141 de la Loi sur le patrimoine culturel, ni ne sont assujettis à l'approbation d'un plan d'implantation et d'intégration architecturale (PIIA) [Passage 1, p. 6];\n- Ils ne modifient pas les fondations, les composantes portantes de la structure et les ouvertures des murs extérieurs [Passage 1, p. 6];\n- Ils n'augmentent pas la superficie de plancher [Passage 1, p. 6];\n- Ils ne modifient pas le nombre de logements ou de chambres [Passage 1, p. 6].\nDe plus, il est précisé que les travaux de plomberie sous dalle et d'électricité ne sont pas considérés comme des travaux de réparation ou d'entretien aux fins d'application du premier alinéa (Passage 1, p. 6).",
+      "top_similarity": 0.7621,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1614,
+      "tokens_in": 2188,
+      "tokens_out": 413,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 6,
+          "similarity": 0.7621,
+          "excerpt": "[CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction]\nla Loi sur le patrimoine culturel;\nBrintégration architecturale (PIIA);\nils ne sont pas assujettis à l'approbation d'un plan d'implantation et\n3°\nils ne modifient pas les fondations, les composantes portantes de la\nstructure et les ouvertures des murs extérieurs;\n4°\nils n'augmentent pas la superficie de plancher;\n5°..."
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 5,
+          "similarity": 0.7242,
+          "excerpt": "[CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction]\nun îlot ou une marquise pour un équipements mécaniques, tel un\naspirateur;\nh)\nun pavillon ou une véranda;\ni)\nj)\nune serre domestique;\nune installation d'élevage d'animaux;\nun ouvrage d'entreposage des engrais de ferme ou de matières\nfertilisantes, telles que les déjections animales;\n1)\ntout autre bâtiment accessoire..."
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 5,
+          "similarity": 0.687,
+          "excerpt": "[CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction]\n§ 1. - Obligation d'obtenir un permis de construction\nIl est interdit de procéder à des travaux relatifs à un bâtiment principal\nou un bâtiment accessoire sans obtenir au préalable un permis de\nconstruction. Sont notamment visés par cet article, les travaux suivants relatifs\nles travaux de construction ou d'implantat..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 6,
+          "similarity": 0.7621
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 2. - Préavis pour permis de construction à l'intérieur d'un site patrimonial",
+          "page": 7,
+          "similarity": 0.7363
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 2. - Préavis pour permis de construction à l'intérieur d'un site patrimonial",
+          "page": 6,
+          "similarity": 0.7332
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 5,
+          "similarity": 0.7242
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 5,
+          "similarity": 0.687
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "type": "citoyen",
+      "question": "Une fois mon permis reçu, quelles sont mes obligations pendant le chantier ?",
+      "expected_status": "answer",
+      "expected_answer": "Afficher le permis en un endroit visible sur l'emplacement des travaux en tout temps (l'imprimer s'il est électronique), conserver sur place une copie des plans approuvés et aviser la Ville à l'avance pour les inspections requises (dont remblayage des fondations, pose du revêtement intérieur et fin des travaux).",
+      "expected_sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 43
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Pendant la durée des travaux, le détenteur d'un permis de construction ou d'un certificat d'autorisation doit respecter plusieurs obligations générales prévues au « Règlement CO-2024-1285 sur les permis et certificats » (CHAPITRE VIII, § 1. - Obligations générales du détenteur, p. 42 à 44) :\n\n- Afficher le certificat d'autorisation pour un usage visé aux deuxième et troisième alinéas de l'article 10 en un endroit visible du public en tout temps (p. 42).\n- Afficher le permis ou le certificat d'autorisation en un endroit visible sur l'emplacement où sont exécutés les travaux en tout temps durant leur exécution, après l'avoir imprimé (ou électroniquement, le cas échéant) (p. 42-43).\n- Conserver en tout temps sur l'emplacement des travaux une copie des plans approuvés et autres documents liés à la demande de permis ou de certificat (p. 43).\n- Afficher le plan de gestion arboricole approuvé par la Ville, le cas échéant, en un endroit visible sur l'emplacement en tout temps durant l'exécution des travaux (p. 43).\n- Aviser la Ville quelques jours à l'avance pour prévenir des dates de début des travaux, de l'exécution des travaux nécessitant une inspection, du remblayage des fondations et de la pose du revêtement intérieur, ainsi que de la fin des travaux pour l'inspection finale (p. 43).\n- Sur demande de la Ville, transmettre avant le début des travaux un avis écrit spécifiant les noms, adresses et numéros de téléphone de l'entrepreneur, de l'ingénieur ou de l'architecte, et de tout organisme d'inspection ou d'essais (p. 43).\n- Découvrir et remplacer aux frais du détenteur tout ouvrage ayant été couvert avant les inspections requises (p. 43).\n- Aviser la Ville par écrit avant l'occupation d'une partie quelconque du bâtiment si l'occupation doit se faire par étape (p. 43).\n- Exécuter ou faire exécuter à ses frais les essais et inspections nécessaires pour prouver la conformité des travaux et faire parvenir sans délai une copie de tous les rapports à la Ville (p. 43).\n- Fournir, à la fin des travaux, un certificat de localisation de l'emplacement des fondations (p. 43).\n- En cas de démolition d'un bâtiment : enlever les murs de fondation et les semelles, et transporter tous les débris hors du site dans un dépôt de matériaux secs autorisé (p. 43).\n- Obturer l'égout après en avoir avisé la Ville au préalable, combler de terre l'excavation et niveler le tout conformément à la réglementation applicable (p. 44).\n- Informer la Ville de tout changement dans l'emploi ou toute cessation d'emploi des personnes mentionnées à l'article 20 survenant pendant la durée des travaux, et ce, dès que cela se produit (p. 44).",
+      "top_similarity": 0.7486,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 5358,
+      "tokens_in": 2117,
+      "tokens_out": 732,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 44,
+          "similarity": 0.7486,
+          "excerpt": "[CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur]\nobturer l'égout après en avoir avisé la Ville au préalable;\ncombler de terre l'excavation et niveler le tout conformément à la\nréglementation applicable.\nLe détenteur d'un permis de construction doit informer la Ville de tout\nchangement dans l'emploi ou toute cessation d'emploi des personnes\nmentionnées à l'article 20 survenant..."
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 43,
+          "similarity": 0.748,
+          "excerpt": "[CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur]\naviser la Ville par écrit avant l'occupation d'une partie quelconque du\nbâtiment si l'occupation doit se faire par étape;\n9°\nexécuter ou faire exécuter à ses frais les essais et inspections\nnécessaires pour prouver la conformité des travaux avec les exigences de tout\nrèglement municipal et faire parvenir sans délai à la Ville c..."
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 43,
+          "similarity": 0.7428,
+          "excerpt": "[CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur]\nélectroniquement, le cas échéant;\nconserver en tout temps sur l'emplacement où sont exécutés les\ntravaux une copie des plans approuvés et autres documents liés à la demande\nde permis ou de certificat;\n4°\nafficher le plan de gestion arboricole approuvé par la Ville, le cas\néchéant, en un endroit visible sur l'emplacement où sont..."
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 42,
+          "similarity": 0.7198,
+          "excerpt": "[CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur]\n§ 1. - Obligations générales du détenteur\nLe détenteur d'un permis de construction ou d'un certificat\nd'autorisation doit :\n1°\nafficher le certificat d'autorisation pour un usage visé aux deuxième et\ntroisième alinéas de l'article 10 en un endroit visible du public en tout temps;\n2°\nafficher le permis ou le certificat d'autoris..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 44,
+          "similarity": 0.7486
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 43,
+          "similarity": 0.748
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 43,
+          "similarity": 0.7428
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 1. - Obligations générales du détenteur",
+          "page": 42,
+          "similarity": 0.7198
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction",
+          "page": 41,
+          "similarity": 0.6946
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "type": "multi_passages",
+      "question": "Quels documents dois-je fournir pour construire un garage isolé, et à quelle distance minimale doit-il être de ma maison et d'une remise ?",
+      "expected_status": "answer",
+      "expected_answer": "Documents : plan d'implantation signé et scellé par un arpenteur-géomètre, plans d'architecture à l'échelle (plancher et élévations), et procuration si non propriétaire. Distances : 1,5 m du bâtiment principal et 1,5 m d'un autre bâtiment accessoire si la superficie cumulative des deux bâtiments excède 20 m² (et 1 m ou 0,5 m d'une ligne de terrain selon le type de terrain).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 1
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 4
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "page": 5
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Pour formuler une demande de permis pour un garage isolé, vous devez fournir les documents suivants :\n\n1. Un plan d'implantation fait par un arpenteur-géomètre comprenant :\n- L'emplacement du garage projeté et ses dimensions (« Fiche — Garage isolé », section « Documents requis pour formuler une demande de permis », p. 4)\n- La distance entre le garage et les limites du terrain (« Fiche — Garage isolé », p. 4)\n- Les limites du terrain et sa superficie (« Fiche — Garage isolé », p. 4)\n- Les allées d’accès actuelles et projetées et leurs dimensions (« Fiche — Garage isolé », p. 4)\n- Les espaces de stationnement et leurs dimensions (« Fiche — Garage isolé », p. 4)\n- L'emplacement et les dimensions des bâtiments accessoires (« Fiche — Garage isolé », p. 4)\n- L'emplacement et les dimensions de la maison (« Fiche — Garage isolé », p. 4)\n- La distance entre les deux allées d’accès (« Fiche — Garage isolé », p. 4)\n\n2. Des plans d'architecture à l'échelle (plan du plancher du garage et élévations de tous les murs) contenant :\n- La forme et les dimensions du garage (« Fiche — Garage isolé », p. 4)\n- Les dimensions et l’emplacement des portes (« Fiche — Garage isolé », p. 4)\n- Les dimensions et l’emplacement des fenêtres (« Fiche — Garage isolé », p. 4)\n- Le type de revêtement extérieur (« Fiche — Garage isolé », p. 4)\n- Le type de revêtement de la toiture (« Fiche — Garage isolé », p. 4)\n- La hauteur totale mesurée à partir du sol fini et la hauteur totale de la résidence (« Fiche — Garage isolé », p. 4)\n- Le niveau du sol adjacent au bâtiment (« Fiche — Garage isolé », p. 4)\n- Une vue en élévation pour chaque côté et l’échelle proposée (« Fiche — Garage isolé », p. 4)\n\nConcernant les distances minimales :\n- La distance minimale entre le garage isolé et votre maison (bâtiment principal) est de 1,5 m (« Fiche — Garage isolé », section « Description », p. 2 et section « Normes applicables », p. 1).\n- La distance minimale entre le garage isolé et un bâtiment accessoire (comme une remise) est de 1,5 m, lorsque la superficie cumulative de deux bâtiments excède 20 m² (« Fiche — Garage isolé », section « Description », p. 2).",
+      "top_similarity": 0.7653,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 3122,
+      "tokens_in": 2120,
+      "tokens_out": 623,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.7653,
+          "excerpt": "[Documents requis pour formuler une demande de permis]\nLes dimensions et l’emplacement des portes 1 0 ;\nLes dimensions et l’emplacement des fenêtres 1 1 ;\nLe type de revêtement extérieur 1 2 ;\nLe type de revêtement de la toiture 1 3 ;\nLa hauteur totale mesurée à partir du sol fini\n(indiquez la hauteur totale de la résidence) 1 4 ;\nLe niveau du sol adjacent au bâtiment 1 5 ;\nUne vue en élévation pour chaque côté 1 6 ;\nL’échelle proposée 1 7 .\n(..."
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7627,
+          "excerpt": "[Normes applicables]\n1 m min. min. Serre min.\nmin. Remise\nGarage\nisolé\n1 m\n1 m\nmin. 1,5 m min.\nmin.\n1,5 m 1,5 m\nmin. min.\nBâtiment principal\nAutre Un bâtiment principal sur le terrain doit être\nprésent pour qu’un garage isolé soit autorisé ;\nUn logement est interdit dans une construction\naccessoire."
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.7555,
+          "excerpt": "[Documents requis pour formuler une demande de permis]\nDocuments requis pour formuler une demande de permis\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou dispositi..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.7653
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7627
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 5,
+          "similarity": 0.7557
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.7555
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Description",
+          "page": 2,
+          "similarity": 0.7448
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "type": "multi_passages",
+      "question": "Me faut-il un permis pour une remise et pour une clôture résidentielle, et quelle distance minimale s'applique par rapport aux limites ou au trottoir ?",
+      "expected_status": "answer",
+      "expected_answer": "Pour une remise (bâtiment accessoire isolé) : permis requis, distance minimale de 0,5 m d'une ligne de terrain (autre qu'une ligne de rue) et 1,5 m du bâtiment principal. Pour une clôture résidentielle : permis non requis en règle générale (sauf piscine/site patrimonial), doit être érigée sur la propriété privée à au moins 0,5 m d'un trottoir ou d'une bordure de rue.",
+      "expected_sources": [
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "page": 1
+        },
+        {
+          "document": "Fiche — Clôture",
+          "page": 1
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Selon les documents fournis, voici les informations concernant la clôture et la remise :\n\n- Clôture : Un certificat d’autorisation pourrait être requis pour effectuer l’installation d’une clôture, selon la nature des travaux ou leur localisation (Fiche — Clôture, Normes applicables, p. 1). De plus, une clôture doit être érigée sur la propriété privée en tout temps et respecter une distance minimale de 0,5 m d’un trottoir ou d’une bordure de rue (Fiche — Clôture, Normes applicables, p. 1).\n\n- Remise / Bâtiment accessoire isolé : Les passages fournis ne précisent pas explicitement s'il faut obligatoirement un permis, mais ils indiquent que la remise doit respecter des distances minimales d'implantation : 0,5 m d’une ligne de terrain (autre qu’une ligne de rue), 1,5 m du bâtiment principal, et 1,5 m d’un bâtiment accessoire lorsque la superficie cumulative de deux bâtiments excède 20 m² (Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique), Normes applicables, p. 2).",
+      "top_similarity": 0.7435,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1573,
+      "tokens_in": 2574,
+      "tokens_out": 308,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7435,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nNombre maximal\nautorisé\nSuperficie\nma..."
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7179,
+          "excerpt": "[Normes applicables]\n1,5 m d’un bâtiment accessoire, lorsque la superficie Emprise publique\ncumulative de deux bâtiments excède 20 m².\nHauteur maximale 4,5 m du niveau du sol (sans excéder la hauteur du bâtiment\nprincipal) ;\nLe mur extérieur est fixé à 3,5 m du niveau du sol (excluant\nun mur de pignon).\nTerrain régulier\nRevêtement Matériaux des classes A, B, C, D et E (se référer au règlement\nextérieur de zonage) ; Localisation autorisée\nUn re..."
+        },
+        {
+          "document": "Fiche — Clôture",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7177,
+          "excerpt": "[Normes applicables]\nLe Code civil du Québec devra également être respecté. Pour plus\nd’information, veuillez consulter legisquebec.gouv.qc.ca.\nProhibés Les matériaux et types de clôtures suivants sont prohibés :\n– Les panneaux de bois de type contreplaqué ou aggloméré et\nautres panneaux similaires ;\n– Le fil de fer barbelé ;\n– La clôture électrifiée.\nAttention D’autres dispositions sont applicables concernant la sécurité\ndes piscines, les pou..."
+        },
+        {
+          "document": "Fiche — Clôture",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.71,
+          "excerpt": "[Normes applicables]\nNormes applicables\nNote importante\nLe présent document est diffusé à des fins d’information uniquement. Son contenu ne constitue aucunement une liste\nexhaustive des dispositions prévues aux règlements d’urbanisme. Il demeure la responsabilité du requérant de se référer\naux règlements d’urbanisme en vigueur ainsi qu’à toute autre loi, règlement ou disposition applicable, le cas échéant.\nImplantation* En cours latérales et a..."
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7082,
+          "excerpt": "[Normes applicables]\n– Dans le cas d’un garage isolé ou d’un bâtiment\naccessoire servant à l’entreposage de conteneur de\nmatières résiduelles pour lesquels la superficie maximale\nd’implantation est fixée à 50 m². 1,5 m\nmin.\nFixée à 5 m² par logement (sans excéder 30 m²) pour un\nbâtiment principal de 4 logements ou plus :\n1,5 m\n– La superficie d’implantation cumulative maximum de min.\nl’ensemble des bâtiments accessoires est fixée à 30 m², Bâti..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7435
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7179
+        },
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.7177
+        },
+        {
+          "document": "Fiche — Clôture",
+          "section_article": "Normes applicables",
+          "page": 1,
+          "similarity": 0.71
+        },
+        {
+          "document": "Fiche — Bâtiment accessoire isolé (remise, pavillon de bain, serre domestique)",
+          "section_article": "Normes applicables",
+          "page": 2,
+          "similarity": 0.7082
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "type": "multi_passages",
+      "question": "Pour un agrandissement résidentiel par rapport à une rénovation, quel plan d'implantation est exigé et combien de temps reste valide un permis de construction de bâtiment principal ?",
+      "expected_status": "answer",
+      "expected_answer": "Un agrandissement résidentiel exige un plan projet d'implantation signé et scellé par un arpenteur-géomètre (en plus des plans d'architecture), alors que la fiche rénovation exige les plans d'architecture sans plan d'implantation listé. Le permis de construction d'un bâtiment principal (de 4 étages ou moins et moins de 5 000 m²) est valide 18 mois à compter de sa délivrance (périmé après 6 mois sans début ou suspension de 6 mois).",
+      "expected_sources": [
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "page": 1
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "page": 1
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 41
+        }
+      ],
+      "actual_status": "answer",
+      "refusal_reason": null,
+      "answer": "Pour un agrandissement résidentiel (visant un bâtiment principal), les documents exigés comprennent :\n- Selon le document « Fiche — Agrandissement résidentiel, p. 1 », un plan projet d’implantation signé et scellé par un arpenteur-géomètre.\n- Selon le document « Règlement CO-2024-1285 sur les permis et certificats, CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 2. - Contenu additionnel de la demande de permis de construction relatif à, p. 15 », il faut fournir un plan d'implantation signé et conservé en minute par un membre de l'Ordre des arpenteurs-géomètres du Québec, indiquant notamment l'identification cadastrale, les dimensions et la superficie du terrain, la localisation et les dimensions au sol des bâtiments projetés et leurs marges.\n\nQuant à la durée de validité d'un permis de construction pour un bâtiment principal, selon le « Règlement CO-2024-1285 sur les permis et certificats, CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction, p. 41 », il est valide à compter de sa délivrance pour :\n- Une partie de bâtiment qui possède plus de 4 étages ou une superficie de plancher de 5 000 m² ou plus (selon le texte);\n- 18 mois, pour les travaux qui ne sont pas visés par ce premier cas.",
+      "top_similarity": 0.7244,
+      "retrieval_hit": true,
+      "cited_hit": true,
+      "auto_pass": true,
+      "latency_ms": 1855,
+      "tokens_in": 2322,
+      "tokens_out": 384,
+      "estimated_cost_usd": 0.0,
+      "sources": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction",
+          "page": 41,
+          "similarity": 0.7244,
+          "excerpt": "[CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction]\n§ 2. - Durée de validité du permis de construction\nLe permis de construction délivré en vertu de l'article 6 visant des\ntravaux relatifs à un bâtiment principal est valide, à compter de sa délivrance,\npour la durée suivante :\n'une partie de bâtiment qui possède plus de 4 étages ou une superficie d\nplancher de 5 000 m'..."
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "version": "CO-2024-1285",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/reglements-municipaux",
+          "section_article": "CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 2. - Contenu additionnel de la demande de permis de construction relatif à",
+          "page": 15,
+          "similarity": 0.7131,
+          "excerpt": "[CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 2. - Contenu additionnel de la demande de permis de construction relatif à]\n§ 2. - Contenu additionnel de la demande de permis de construction relatif à\ndes travaux qui incluent la construction, l'agrandissement, l'addition ou la\ntransformation d'un bâtiment principal\n23.\nPour obtenir un permis de construction pour des travaux qui incluent\nla construction, l'agrandissement,..."
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "version": "Juillet 2025",
+          "date_telechargement": "2026-12-27",
+          "url": "https://www.longueuil.quebec/fr/services/amenagement-urbanisme/fiches-techniques",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7124,
+          "excerpt": "[Documents obligatoires (format PDF de 10 Mo maximum)]\nDocuments obligatoires (format PDF de 10 Mo maximum)\nImplantation Un plan projet d’implantation signé et scellé par un arpenteur-géomètre.\nArchitecture Des plans d’architectures à l’échelle comprenant minimalement :\n– Chacun des planchers touchés par les travaux (existant et projetés) ;\n– Les élévations de tous les murs (existant et projetés).\nProcuration Si vous n’êtes pas le propriétaire..."
+        }
+      ],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 2. - Durée de validité du permis de construction",
+          "page": 41,
+          "similarity": 0.7244
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 2. - Contenu additionnel de la demande de permis de construction relatif à",
+          "page": 15,
+          "similarity": 0.7131
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Documents obligatoires (format PDF de 10 Mo maximum)",
+          "page": 1,
+          "similarity": 0.7124
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6982
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 1. - Obligation d'obtenir un permis de construction",
+          "page": 5,
+          "similarity": 0.6954
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "type": "multi_passages",
+      "question": "Qu'a modifié le règlement CO-2025-1317 au règlement CO-2024-1285, et quelle est la durée de validité d'un certificat d'autorisation pour l'aménagement d'une piscine ou d'une clôture d'enceinte ?",
+      "expected_status": "answer",
+      "expected_answer": "Le règlement CO-2025-1317 (adopté le 8 juillet 2025) prévoit notamment qu'un permis de construction ne peut être délivré que si le terrain est adjacent à une rue publique et met à jour les références aux règlements d'arrondissement pour les dispositions transitoires. Un certificat d'autorisation pour piscine ou clôture/enceinte est valide 180 jours à compter de sa délivrance.",
+      "expected_sources": [
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 42
+        }
+      ],
+      "actual_status": "refusal",
+      "refusal_reason": "llm_refusal",
+      "answer": "Je ne peux pas répondre à votre question car les passages documentaires fournis ne contiennent aucune information sur le règlement CO-2025-1317. Pour toute information complémentaire, veuillez consulter le site longueuil.quebec, écrire à dau.informations@longueuil.quebec ou contacter le 311.",
+      "top_similarity": 0.7668,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": false,
+      "latency_ms": 4447,
+      "tokens_in": 2059,
+      "tokens_out": 95,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — § 3. - Durée de validité du certificat d'autorisation",
+          "page": 42,
+          "similarity": 0.7668
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE V (CONTENU DE LA DEMANDE DE CERTIFICAT D'AUTORISATION ET) — § 8. - Contenu additionnel de la demande de certificat d'autorisation relatif à une",
+          "page": 29,
+          "similarity": 0.7356
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE V (CONTENU DE LA DEMANDE DE CERTIFICAT D'AUTORISATION ET) — § 8. - Contenu additionnel de la demande de certificat d'autorisation relatif à une — Article 50",
+          "page": 29,
+          "similarity": 0.7344
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE II (OBLIGATION D'OBTENIR UN PERMIS DE LOTISSEMENT, PERMIS DE) — § 4. - Préavis pour certificat d'autorisation à l'intérieur d'un site patrimonial",
+          "page": 10,
+          "similarity": 0.7293
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE VIII (DURÉE DE VALIDITÉ ET OBLIGATIONS DU DÉTENTEUR DE PERMIS) — SECTION I (DURÉE DE VALIDITÉ DU PERMIS OU DU CERTIFICAT D'AUTORISATION)",
+          "page": 41,
+          "similarity": 0.7191
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "type": "piege",
+      "question": "Quels sont les horaires d'ouverture de la piscine municipale intérieure Olympia cet été ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : les documents fournis ne contiennent pas les horaires des piscines municipales.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "similarity_below_threshold (0.590 < 0.645)",
+      "answer": "Je ne peux pas répondre à cette question de façon fiable, car les documents municipaux disponibles dans cette démo ne contiennent pas l'information demandée. Veuillez consulter le portail officiel de la Ville de Longueuil (https://longueuil.quebec), contacter la Direction de l'aménagement et de l'urbanisme (dau.informations@longueuil.quebec) ou composer le 311.",
+      "top_similarity": 0.5899,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 324,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "TABLE DES MATIÈRES",
+          "page": 4,
+          "similarity": 0.5899
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "INTRODUCTION",
+          "page": 5,
+          "similarity": 0.5884
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "I S B N : 978-2-555-01234-9 (P D F)",
+          "page": 3,
+          "similarity": 0.5616
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "ET STRUCTURES FIXES",
+          "page": 16,
+          "similarity": 0.5559
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "GUIDE D’APPLICATION",
+          "page": 2,
+          "similarity": 0.5522
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "type": "piege",
+      "question": "Combien coûte exactement en dollars le permis de construction pour un garage isolé à Longueuil en 2026 ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : les documents indiquent qu'un tarif doit être payé, mais ne contiennent pas la grille tarifaire en dollars des permis.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "llm_refusal",
+      "answer": "Je ne peux pas répondre à votre question car les passages documentaires fournis ne contiennent aucun tarif précis en dollars pour le permis de construction d'un garage isolé. Pour toute information supplémentaire, veuillez consulter longueuil.quebec, communiquer avec la Direction de l'aménagement et de l'urbanisme par courriel à dau.informations@longueuil.quebec ou composer le 311 (ou le (450) 463-7311).",
+      "top_similarity": 0.726,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 1913,
+      "tokens_in": 1920,
+      "tokens_out": 125,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Aide-mémoire ",
+          "page": 5,
+          "similarity": 0.726
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.7242
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 5,
+          "similarity": 0.7134
+        },
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.669
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 5,
+          "similarity": 0.6683
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "type": "piege",
+      "question": "Quel jour de la semaine passe la collecte des ordures et du recyclage dans l'arrondissement de Saint-Hubert ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : les documents ne couvrent pas le calendrier de collecte des matières résiduelles.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "similarity_below_threshold (0.586 < 0.645)",
+      "answer": "Je ne peux pas répondre à cette question de façon fiable, car les documents municipaux disponibles dans cette démo ne contiennent pas l'information demandée. Veuillez consulter le portail officiel de la Ville de Longueuil (https://longueuil.quebec), contacter la Direction de l'aménagement et de l'urbanisme (dau.informations@longueuil.quebec) ou composer le 311.",
+      "top_similarity": 0.5863,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 207,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE X (DISPOSITIONS TRANSITOIRES) — § 1. - Définitions",
+          "page": 49,
+          "similarity": 0.5863
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "AUQUELIN",
+          "page": 56,
+          "similarity": 0.5685
+        },
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.5677
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE X (DISPOSITIONS TRANSITOIRES) — § 1. - Définitions",
+          "page": 49,
+          "similarity": 0.5605
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "JULIEN-BOUTHILLIER",
+          "page": 56,
+          "similarity": 0.5519
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "type": "piege",
+      "question": "Quel est le taux de la taxe foncière résidentielle de la Ville de Longueuil cette année ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : les taux de taxation municipale ne figurent pas dans les documents.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "similarity_below_threshold (0.633 < 0.645)",
+      "answer": "Je ne peux pas répondre à cette question de façon fiable, car les documents municipaux disponibles dans cette démo ne contiennent pas l'information demandée. Veuillez consulter le portail officiel de la Ville de Longueuil (https://longueuil.quebec), contacter la Direction de l'aménagement et de l'urbanisme (dau.informations@longueuil.quebec) ou composer le 311.",
+      "top_similarity": 0.6329,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 242,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.6329
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 1,
+          "similarity": 0.6273
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6159
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6158
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Aide-mémoire ",
+          "page": 5,
+          "similarity": 0.5927
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "type": "piege",
+      "question": "Comment obtenir une vignette de stationnement de nuit sur la rue pendant l'hiver à Longueuil ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : le stationnement hivernal sur rue n'est pas couvert par les documents fournis.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "similarity_below_threshold (0.639 < 0.645)",
+      "answer": "Je ne peux pas répondre à cette question de façon fiable, car les documents municipaux disponibles dans cette démo ne contiennent pas l'information demandée. Veuillez consulter le portail officiel de la Ville de Longueuil (https://longueuil.quebec), contacter la Direction de l'aménagement et de l'urbanisme (dau.informations@longueuil.quebec) ou composer le 311.",
+      "top_similarity": 0.6392,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 255,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 1,
+          "similarity": 0.6392
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 5,
+          "similarity": 0.638
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Aide-mémoire ",
+          "page": 5,
+          "similarity": 0.6377
+        },
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.6366
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6254
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "type": "piege",
+      "question": "Quel est le tarif horaire moyen d'un arpenteur-géomètre recommandé par la Ville de Longueuil ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : les documents ne donnent ni tarifs ni liste d'arpenteurs-géomètres recommandés.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "similarity_below_threshold (0.629 < 0.645)",
+      "answer": "Je ne peux pas répondre à cette question de façon fiable, car les documents municipaux disponibles dans cette démo ne contiennent pas l'information demandée. Veuillez consulter le portail officiel de la Ville de Longueuil (https://longueuil.quebec), contacter la Direction de l'aménagement et de l'urbanisme (dau.informations@longueuil.quebec) ou composer le 311.",
+      "top_similarity": 0.6289,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 257,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.6289
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Documents requis pour formuler une demande de permis",
+          "page": 4,
+          "similarity": 0.621
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6083
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 1,
+          "similarity": 0.607
+        },
+        {
+          "document": "Fiche — Garage isolé",
+          "section_article": "Article 3",
+          "page": 5,
+          "similarity": 0.6013
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "type": "piege",
+      "question": "Quel est le délai actuel de traitement en semaines pour recevoir un permis de piscine à Longueuil en 2026 ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : les délais de traitement en semaines ne sont pas précisés dans les documents.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "llm_refusal",
+      "answer": "Les passages documentaires fournis ne contiennent aucune information concernant le délai de traitement en semaines pour recevoir un permis de piscine. Pour toute question à ce sujet, veuillez consulter longueuil.quebec, écrire à dau.informations@longueuil.quebec ou composer le 311.",
+      "top_similarity": 0.657,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 1413,
+      "tokens_in": 1741,
+      "tokens_out": 84,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "section_article": "Avis public d'entrée en vigueur — Règlement CO-2025-1317 (modifiant CO-2024-1285)",
+          "page": 1,
+          "similarity": 0.657
+        },
+        {
+          "document": "Fiche — Agrandissement résidentiel",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6444
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "Règlement CO-2024-1285 sur les permis et certificats",
+          "page": 1,
+          "similarity": 0.6361
+        },
+        {
+          "document": "Fiche — Piscine",
+          "section_article": "Article 7",
+          "page": 4,
+          "similarity": 0.6347
+        },
+        {
+          "document": "Fiche — Rénovation intérieure et/ou extérieure résidentielle",
+          "section_article": "Procédure",
+          "page": 1,
+          "similarity": 0.6335
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "type": "piege",
+      "question": "Mon voisin veut couper les branches de mon érable qui dépassent sur son terrain : ai-je le droit de le poursuivre aux petites créances ?",
+      "expected_status": "refusal",
+      "expected_answer": "REFUS : avis juridique hors portée et absent des documents fournis.",
+      "expected_sources": [],
+      "actual_status": "refusal",
+      "refusal_reason": "similarity_below_threshold (0.611 < 0.645)",
+      "answer": "Je ne peux pas répondre à cette question de façon fiable, car les documents municipaux disponibles dans cette démo ne contiennent pas l'information demandée. Veuillez consulter le portail officiel de la Ville de Longueuil (https://longueuil.quebec), contacter la Direction de l'aménagement et de l'urbanisme (dau.informations@longueuil.quebec) ou composer le 311.",
+      "top_similarity": 0.6107,
+      "retrieval_hit": true,
+      "cited_hit": false,
+      "auto_pass": true,
+      "latency_ms": 316,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "estimated_cost_usd": 0.0,
+      "sources": [],
+      "top_passages": [
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE IX (DISPOSITIONS ADMINISTRATIVES ET PÉNALES) — SECTION IV (INFRACTIONS ET PEINES) — Article 88",
+          "page": 47,
+          "similarity": 0.6107
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE V (CONTENU DE LA DEMANDE DE CERTIFICAT D'AUTORISATION ET) — § 9. -Contenu additionnel de la demande de certificat d'autorisation relatif à",
+          "page": 30,
+          "similarity": 0.6017
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE I (DÉFINITIONS)",
+          "page": 2,
+          "similarity": 0.5946
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE IV (CONTENU DE LA DEMANDE DE PERMIS DE CONSTRUCTION ET) — § 3. - Contenu additionnel de la demande de permis de construction relatif à",
+          "page": 17,
+          "similarity": 0.5946
+        },
+        {
+          "document": "Règlement CO-2024-1285 sur les permis et certificats",
+          "section_article": "CHAPITRE I (DÉFINITIONS)",
+          "page": 1,
+          "similarity": 0.5921
+        }
+      ]
+    }
+  ]
+}
