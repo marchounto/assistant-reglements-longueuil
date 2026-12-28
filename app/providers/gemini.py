@@ -50,7 +50,7 @@ def _retry_rate_limit[T](fn: Callable[[], T], max_attempts: int = 8, base_delay:
 
 def _require_api_key(settings: Settings) -> str:
     key = settings.gemini_api_key.strip()
-    if not key or key.startswith("remplacer_"):
+    if not key or key.startswith(("remplacer_", "<")):
         raise ValueError(
             "GEMINI_API_KEY manquante dans .env. Créez une clé gratuite sur "
             "https://aistudio.google.com/ et renseignez GEMINI_API_KEY."

@@ -60,7 +60,12 @@ def verify_access(
 ) -> None:
     """Vérifie le mot de passe de démo et applique le rate limit par IP."""
     provided = _extract_password(request)
-    expected = settings.app_password
+    expected = settings.app_password.strip()
+    if not expected:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="APP_PASSWORD non configuré sur le serveur (.env).",
+        )
     if not provided or not secrets.compare_digest(provided, expected):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,

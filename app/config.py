@@ -33,8 +33,8 @@ class Settings(BaseSettings):
     gemini_paid_input_price_per_million: float = 0.30
     gemini_paid_output_price_per_million: float = 2.50
 
-    # Base PostgreSQL + pgvector
-    database_url: str = "postgresql://rag:rag_local_dev@127.0.0.1:5432/reglements"
+    # Base PostgreSQL + pgvector (définie dans .env)
+    database_url: str = ""
 
     # Paramètres RAG & refus
     embedding_dimensions: int = 1024
@@ -42,8 +42,8 @@ class Settings(BaseSettings):
     similarity_threshold: float = 0.645
     use_hybrid_search: bool = True
 
-    # Sécurité & rétention
-    app_password: str = "changer-ce-mot-de-passe-demo"
+    # Sécurité & rétention (APP_PASSWORD obligatoire dans .env)
+    app_password: str = ""
     rate_limit_per_minute: int = 20
     log_retention_days: int = 30
 
